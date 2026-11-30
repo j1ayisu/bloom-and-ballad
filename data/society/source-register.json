@@ -1,0 +1,150 @@
+{
+  "sources": [
+    {
+      "file": "outputs/plant_social_context_2026-11-27/inherited_result_checks.json",
+      "sha256": "b14fa659f3f27ba346bd5647a51b218ce75c8f6da19c12156e9079e6d02298a9"
+    },
+    {
+      "file": "outputs/plant_social_context_2026-11-27/lexical_support.json",
+      "sha256": "b2fadc8ecc801f01dd569d8ce6c9070fcbc20fca85aaf347bcbea4de0617d69a"
+    },
+    {
+      "file": "outputs/plant_social_context_2026-11-27/comparative_case_ledger.json",
+      "sha256": "9a8427be269b2f0e8f90291489c2ad726215967801829c77e4c1d912240b8196"
+    },
+    {
+      "file": "outputs/plant_social_context_2026-11-27/verified_profile_passages.json",
+      "sha256": "115f1e7f9d4f5a6f4dc4f76b5c009e35d7064a29b6c03710212e1cf1cfd6cdc4"
+    },
+    {
+      "file": "outputs/plant_social_context_2026-11-27/retrieval_screen.json",
+      "sha256": "795d74851ab36768528ce6421423462240b164c5d808138d2c2bc410d989ca2b"
+    },
+    {
+      "file": "outputs/plant_social_context_2026-11-27/scholarship_ledger.json",
+      "sha256": "888f4a025c85e4f838afc38029665306cc35803bddd406a3cc9b9d06e433185a"
+    }
+  ],
+  "quoted_records": [
+    {
+      "ebba_id": "20181",
+      "working_group": "20181",
+      "date": "1631",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "b6c3f614990954373bbbb398e2bbdb3047de85174f660c4bdab8ff1fb5994307"
+    },
+    {
+      "ebba_id": "32995",
+      "working_group": "32995",
+      "date": "1685-1688",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "38b0980b5c751bba3ca847b867e74193cacfff2ad79c81d32efe6c782a2c2c92"
+    },
+    {
+      "ebba_id": "20167",
+      "working_group": "20167",
+      "date": "1615?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "41a8feb57e025ad0b4b9672188ae4dd68e4754badee8fba692cc760bfb1253e2"
+    },
+    {
+      "ebba_id": "21029",
+      "working_group": "21029",
+      "date": "1678-1680",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "0749cfa68f58a80c3712cbc23c2929d038436b1d65983971b3a32b18c1374e20"
+    },
+    {
+      "ebba_id": "21112",
+      "working_group": "21112",
+      "date": "1681-1684",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "72d9d6a49afc35bbfa5c4fb722cb59c4f649609b4f9009e703ea1ded3c944591"
+    },
+    {
+      "ebba_id": "30019",
+      "working_group": "30019",
+      "date": "1619-1629 ?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "b2faeb184ca5c01532c0ded7c429c5c440ad28f0b10179971ba78178ec054fb6"
+    },
+    {
+      "ebba_id": "30586",
+      "working_group": "21373",
+      "date": "1601-1640 ?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "b4a7367edeb315db84ee87fd339d22803629b141af27495ac03d9327b2a55d18"
+    },
+    {
+      "ebba_id": "21402",
+      "working_group": "21402",
+      "date": "1680",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "408e63635f3ef14ec537595d9ba54f993bd22069e2d7a8347b42d6cf6d7f1e7f"
+    },
+    {
+      "ebba_id": "30169",
+      "working_group": "30169",
+      "date": "1619-1629 ?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "e722d2ad4584d6bea854668cc7b0154670eb9af35acd33954c86a54c4bc6754b"
+    },
+    {
+      "ebba_id": "21223",
+      "working_group": "21223",
+      "date": "1685",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "38e39bbb0be3b88981bf81db7c93e087380630b97ba39c785b744a027ca35b50"
+    },
+    {
+      "ebba_id": "20159",
+      "working_group": "20159",
+      "date": "1617?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "38364c58e0025853995cd4cd0862f6f235c81386b9342063cfc123e7401565d3"
+    },
+    {
+      "ebba_id": "20099",
+      "working_group": "20099",
+      "date": "1628?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "144b2955e0d54d0a2772bd2a0cacf0cdefb87e36a4219c7abc69652c036233c2"
+    },
+    {
+      "ebba_id": "21918",
+      "working_group": "21918",
+      "date": "1674-1679",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "8c05e4fe184452a0bcd866a4b63a070d9ec82a9ea85220f5a83044e46110a79d"
+    },
+    {
+      "ebba_id": "20644",
+      "working_group": "20644",
+      "date": "1678-1688 ?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "01e3918d6b93e72f6173cb6b01db0492e173b494674239f049b8f8596301974b"
+    },
+    {
+      "ebba_id": "20222",
+      "working_group": "20222",
+      "date": "1672-1696 ?",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "d35265d8c310b4c883f1c0f540a289556349ea827774a18e4afd26b21350b465"
+    },
+    {
+      "ebba_id": "20861",
+      "working_group": "20861",
+      "date": "1687",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "9eafd0feb77f3fea9c3fab73664589b5d14a05b85d2c40c075a1623c19f401c2"
+    },
+    {
+      "ebba_id": "21324",
+      "working_group": "21324",
+      "date": "1689",
+      "read_scope": "Complete original transcription including all encoded parts",
+      "source_sha256": "0cd08d70c477c9fdc60e950cce0dbde1f19b77ca1a7de8d47c2b82e0915dbadc"
+    }
+  ],
+  "editorial_change": "Visible evidence, sampling disclosure, structured comparison access and scope-qualified historical interpretation; no new corpus coding."
+}

@@ -1,0 +1,193 @@
+{
+  "beauty": {
+    "stats": [
+      {
+        "plant": "rose",
+        "topic": "love",
+        "plant_records": 150,
+        "plant_denominator": 304,
+        "background_records": 1745,
+        "background_denominator": 5441,
+        "plant_percent": 49.3421052631579,
+        "background_percent": 32.07131042087852,
+        "record_gap_pp": 17.27079484227938,
+        "equal_group_gap_pp": 22.617912455495677,
+        "restricted_gap_pp": 33.90915634352389,
+        "restricted_plant_records": 37,
+        "restricted_plant_denominator": 63,
+        "leave_one_group_gap_range_pp": [
+          16.423672856713463,
+          18.604365254797166
+        ]
+      },
+      {
+        "plant": "lily",
+        "topic": "love",
+        "plant_records": 94,
+        "plant_denominator": 189,
+        "background_records": 1804,
+        "background_denominator": 5564,
+        "plant_percent": 49.735449735449734,
+        "background_percent": 32.42271746944644,
+        "record_gap_pp": 17.312732266003295,
+        "equal_group_gap_pp": 22.237191203857876,
+        "restricted_gap_pp": 28.241157749354468,
+        "restricted_plant_records": 21,
+        "restricted_plant_denominator": 39,
+        "leave_one_group_gap_range_pp": [
+          15.09109468524969,
+          19.51098418801212
+        ]
+      },
+      {
+        "plant": "rose",
+        "topic": "marriage",
+        "plant_records": 68,
+        "plant_denominator": 304,
+        "background_records": 1235,
+        "background_denominator": 5441,
+        "plant_percent": 22.36842105263158,
+        "background_percent": 22.698033449733504,
+        "record_gap_pp": -0.3296123971019256,
+        "equal_group_gap_pp": -0.22596267917207313,
+        "restricted_gap_pp": 11.69829904913437,
+        "restricted_plant_records": 20,
+        "restricted_plant_denominator": 63,
+        "leave_one_group_gap_range_pp": [
+          -2.970142293270919,
+          0.27493952323947024
+        ]
+      },
+      {
+        "plant": "lily",
+        "topic": "marriage",
+        "plant_records": 40,
+        "plant_denominator": 189,
+        "background_records": 1264,
+        "background_denominator": 5564,
+        "plant_percent": 21.164021164021165,
+        "background_percent": 22.71746944644141,
+        "record_gap_pp": -1.553448282420245,
+        "equal_group_gap_pp": -2.2319994819994804,
+        "restricted_gap_pp": 2.5460877919894322,
+        "restricted_plant_records": 9,
+        "restricted_plant_denominator": 39,
+        "leave_one_group_gap_range_pp": [
+          -5.957692910128562,
+          -0.6180219326292563
+        ]
+      }
+    ],
+    "local": "Nearby words: cheeks in 38/192 rose text groups; white in 30/100 lily text groups.",
+    "check": "Love remains above background after group weighting and in the restricted period/place subset. Marriage is more sensitive to scope: its small negative full-collection gaps become positive in that subset.",
+    "claim": "The data identifies a recurring language of bodies and courtship. A marriage interpretation must be established in particular songs.",
+    "boundary": "The comparison does not measure how often floral beauty expresses obedience or resistance."
+  },
+  "choice": {
+    "stats": [
+      {
+        "plant": "willow",
+        "topic": "love",
+        "plant_records": 54,
+        "plant_denominator": 71,
+        "background_records": 1844,
+        "background_denominator": 5682,
+        "plant_percent": 76.05633802816901,
+        "background_percent": 32.45336149243224,
+        "record_gap_pp": 43.602976535736765,
+        "equal_group_gap_pp": 51.77313349582256,
+        "restricted_gap_pp": 57.68049155145929,
+        "restricted_plant_records": 15,
+        "restricted_plant_denominator": 18,
+        "leave_one_group_gap_range_pp": [
+          40.56251152344077,
+          53.260924221853465
+        ]
+      }
+    ],
+    "local": "Nearby word: wear in 13/34 willow text groups.",
+    "check": "The love-topic gap remains positive with equal group weights (+51.8 points), in the restricted subset (+57.7), and when any one focal group is removed (+40.6 to +53.3).",
+    "claim": "Romantic context and the repeated wearable form give a basis for comparing how characters use willow.",
+    "boundary": "These data do not estimate what proportion of willow songs ends in marriage or independence."
+  },
+  "pleasure": {
+    "stats": [
+      {
+        "plant": "barley",
+        "topic": "alcohol",
+        "plant_records": 28,
+        "plant_denominator": 73,
+        "background_records": 288,
+        "background_denominator": 5678,
+        "plant_percent": 38.35616438356164,
+        "background_percent": 5.072208524128214,
+        "record_gap_pp": 33.283955859433426,
+        "equal_group_gap_pp": 34.23881429775514,
+        "restricted_gap_pp": 50.51313755795982,
+        "restricted_plant_records": 14,
+        "restricted_plant_denominator": 25,
+        "leave_one_group_gap_range_pp": [
+          25.69702224510256,
+          36.104262064107076
+        ]
+      },
+      {
+        "plant": "tobacco",
+        "topic": "alcohol",
+        "plant_records": 21,
+        "plant_denominator": 59,
+        "background_records": 296,
+        "background_denominator": 5694,
+        "plant_percent": 35.59322033898305,
+        "background_percent": 5.198454513523006,
+        "record_gap_pp": 30.394765825460045,
+        "equal_group_gap_pp": 36.97452048575644,
+        "restricted_gap_pp": 42.579702672510095,
+        "restricted_plant_records": 13,
+        "restricted_plant_denominator": 27,
+        "leave_one_group_gap_range_pp": [
+          26.944402629334142,
+          34.42418699591096
+        ]
+      }
+    ],
+    "local": "Nearby word: beer in 10/46 tobacco text groups.",
+    "check": "The alcohol gaps remain positive with equal group weights: barley +34.2 points; tobacco +37.0. They also remain positive in the restricted period/place subset and the leave-one-group checks.",
+    "claim": "Consumption is a recurring context across the collection. The song comparison asks how that pleasure is evaluated.",
+    "boundary": "A drinking-topic tag does not measure approval, happiness or responsible behaviour."
+  },
+  "honour": {
+    "stats": [
+      {
+        "plant": "laurel",
+        "topic": "military / war",
+        "plant_records": 23,
+        "plant_denominator": 50,
+        "background_records": 619,
+        "background_denominator": 5702,
+        "plant_percent": 46.0,
+        "background_percent": 10.855840056120659,
+        "record_gap_pp": 35.144159943879345,
+        "equal_group_gap_pp": 33.20781540480443,
+        "restricted_gap_pp": 29.923076923076923,
+        "restricted_plant_records": 8,
+        "restricted_plant_denominator": 20,
+        "leave_one_group_gap_range_pp": [
+          30.448507769966298,
+          37.06082661054601
+        ]
+      }
+    ],
+    "local": "Nearby word: crown in 13/44 laurel text groups.",
+    "check": "The military-topic gap remains positive with equal group weights (+33.2 points), in the restricted subset (+29.9), and after removing one focal group (+30.4 to +37.1).",
+    "claim": "Military topics and crowning vocabulary support examining public recognition as a recurring setting.",
+    "boundary": "The gender disagreement below is a reading of one song, not a corpus-wide count of women claiming military honour."
+  },
+  "ceremony": {
+    "stats": [],
+    "local": "Coverage: rosemary occurs in 11 records and five working text groups. These are plant counts, not counts of a ceremonial meaning.",
+    "check": "No corpus-wide coding of virginity or ceremonial roles has been completed. This example compares two explicitly stated uses.",
+    "claim": "The comparison establishes that a similar stated virtue can accompany wedding joy and funeral grief.",
+    "boundary": "The two sources establish possibilities; they do not show how prevalent those meanings were."
+  }
+}

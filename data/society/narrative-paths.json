@@ -1,0 +1,68 @@
+[
+  {
+    "title": "A constant Wife",
+    "ebba_id": "20181",
+    "stages": [
+      {
+        "label": "Obstructed courtship",
+        "lines": "L5-54"
+      },
+      {
+        "label": "Chosen marriage",
+        "lines": "L57-64"
+      },
+      {
+        "label": "Floral praise + service",
+        "lines": "L89-112"
+      },
+      {
+        "label": "Men: be kind and true",
+        "lines": "L121-128"
+      }
+    ]
+  },
+  {
+    "title": "Willow Green into White",
+    "ebba_id": "21029",
+    "stages": [
+      {
+        "label": "Distress answered",
+        "lines": "L1-16"
+      },
+      {
+        "label": "Constancy over money",
+        "lines": "L17-48"
+      },
+      {
+        "label": "Marriage narrated",
+        "lines": "L57-72"
+      },
+      {
+        "label": "Take this as a pattern",
+        "lines": "L73-80"
+      }
+    ]
+  },
+  {
+    "title": "Cupid's Trappan",
+    "ebba_id": "21112",
+    "stages": [
+      {
+        "label": "Betrayal and anger",
+        "lines": "L1-45"
+      },
+      {
+        "label": "Freedom + chastity",
+        "lines": "L46-70"
+      },
+      {
+        "label": "Willow into carnation",
+        "lines": "L71-80"
+      },
+      {
+        "label": "Prefer no false marriage",
+        "lines": "L86-95"
+      }
+    ]
+  }
+]

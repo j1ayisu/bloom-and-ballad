@@ -1,0 +1,552 @@
+{
+  "title": "Plants & Society",
+  "hero": {
+    "title": "From measured patterns to historical meaning",
+    "body": "Our analysis identifies recurring plant contexts across the database. Here, each main theme begins with the measured pattern, its comparison group and the checks on it. Contrasting songs and historical scholarship then explain how those recurring contexts can express expectations about beauty, relationships, responsibility and honour.",
+    "scope": "Statistics describe the supplied collection, including uncertain dates and places. The historical readings concern the selected songs shown here; they do not measure what everyone believed.",
+    "reading_hint": "Read each theme in three steps: the measured pattern, the contrasting songs, and the historical interpretation.",
+    "count_note": "Percentages below use records with archive topic labels. The comparison excludes related versions containing the focal plant. Gaps are percentage-point differences, not significance tests. Nearby-word counts use working text groups."
+  },
+  "stories": [
+    {
+      "id": "beauty",
+      "number": "01",
+      "title": "Beauty and the ideal partner",
+      "plants": [
+        "Rose",
+        "Lily"
+      ],
+      "question": "What does praising beauty ask of a person?",
+      "pattern": "The data identifies a recurring language of bodies and courtship. A marriage interpretation must be established in particular songs.",
+      "quotes": [
+        {
+          "ebba_id": "20181",
+          "start": 105,
+          "end": 108,
+          "title": "A constant Wife",
+          "voice": "The husband praises his wife.",
+          "gloss": "He praises her pale hand and the service she gives him.",
+          "text": "Her Lilly hand is at command,\nto doe me any service:\nAnd quickly she will understand\na matter whatsoere it is.",
+          "date": "1631",
+          "place": "London",
+          "url": "https://ebba.english.ucsb.edu/ballad/20181/ebba-xml-20181",
+          "preview_start": 105,
+          "preview_end": 106,
+          "preview": "Her Lilly hand is at command,\nto doe me any service:"
+        },
+        {
+          "ebba_id": "32995",
+          "start": 47,
+          "end": 51,
+          "title": "The Passionate Damsel",
+          "voice": "A woman describes her desire for a husband.",
+          "gloss": "She compares her former beauty with the colour she has lost in distress.",
+          "text": "My Cheeks were once clear, white and red,\nlike the very Rose or the Lillies so fair;\nBut now you may see it is paler then Lead,\nand I am almost at the point of Despair\nFor a Husband.",
+          "date": "1685-1688",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/32995/ebba-xml-32995",
+          "preview_start": 47,
+          "preview_end": 51,
+          "preview": "My Cheeks were once clear, white and red,\nlike the very Rose or the Lillies so fair;\nBut now you may see it is paler then Lead,\nand I am almost at the point of Despair\nFor a Husband."
+        }
+      ],
+      "interpretation": "In the first song, floral beauty joins an ideal of service. Yet the wife also chooses her partner against family pressure, and the ending asks men to be kind and true. In the second, a woman uses floral beauty to voice her own desire and distress.",
+      "takeaway": "The recurring beauty language serves different speakers and expectations. A particular song can connect it with marriage without making every rose or lily a marriage symbol.",
+      "scholarship": "Karim-Cooper links beauty conventions with expectations about conduct. Our counts show the repeated vocabulary; the contrasting voices show what particular songs do with it.",
+      "refs": [
+        "K"
+      ],
+      "detail_title": "Read the complete passages and wider context",
+      "detail": "A constant Wife praises a marriage opposed by the woman's relatives because of unequal wealth. The husband also forces his way into their house; its praise of loyalty should not erase the violence in the story. The final appeal for men to be kind and true adds a reciprocal obligation. The Passionate Damsel offers to work and support a husband. These are constructed ballad voices, not direct testimony from all women or men.",
+      "layout_cn": "先显示统计表、分母和检查结果，再放两张短原文卡片；完整原文可展开。历史解释明确说明数字支持哪一步。",
+      "link": "See the rose and lily evidence",
+      "target": "Plants / rose and lily; Data & Patterns / #words",
+      "evidence_link": "See the word and topic evidence",
+      "evidence_target": "Data & Patterns / #words; Plants / rose and lily",
+      "supporting_data": "Our word analysis finds cheeks near rose in 38 of 192 text groups, and white near lily in 30 of 100. Love topics are more common than in their comparison groups; marriage topics are not.",
+      "evidence": {
+        "stats": [
+          {
+            "plant": "rose",
+            "topic": "love",
+            "plant_records": 150,
+            "plant_denominator": 304,
+            "background_records": 1745,
+            "background_denominator": 5441,
+            "plant_percent": 49.3421052631579,
+            "background_percent": 32.07131042087852,
+            "record_gap_pp": 17.27079484227938,
+            "equal_group_gap_pp": 22.617912455495677,
+            "restricted_gap_pp": 33.90915634352389,
+            "restricted_plant_records": 37,
+            "restricted_plant_denominator": 63,
+            "leave_one_group_gap_range_pp": [
+              16.423672856713463,
+              18.604365254797166
+            ]
+          },
+          {
+            "plant": "lily",
+            "topic": "love",
+            "plant_records": 94,
+            "plant_denominator": 189,
+            "background_records": 1804,
+            "background_denominator": 5564,
+            "plant_percent": 49.735449735449734,
+            "background_percent": 32.42271746944644,
+            "record_gap_pp": 17.312732266003295,
+            "equal_group_gap_pp": 22.237191203857876,
+            "restricted_gap_pp": 28.241157749354468,
+            "restricted_plant_records": 21,
+            "restricted_plant_denominator": 39,
+            "leave_one_group_gap_range_pp": [
+              15.09109468524969,
+              19.51098418801212
+            ]
+          },
+          {
+            "plant": "rose",
+            "topic": "marriage",
+            "plant_records": 68,
+            "plant_denominator": 304,
+            "background_records": 1235,
+            "background_denominator": 5441,
+            "plant_percent": 22.36842105263158,
+            "background_percent": 22.698033449733504,
+            "record_gap_pp": -0.3296123971019256,
+            "equal_group_gap_pp": -0.22596267917207313,
+            "restricted_gap_pp": 11.69829904913437,
+            "restricted_plant_records": 20,
+            "restricted_plant_denominator": 63,
+            "leave_one_group_gap_range_pp": [
+              -2.970142293270919,
+              0.27493952323947024
+            ]
+          },
+          {
+            "plant": "lily",
+            "topic": "marriage",
+            "plant_records": 40,
+            "plant_denominator": 189,
+            "background_records": 1264,
+            "background_denominator": 5564,
+            "plant_percent": 21.164021164021165,
+            "background_percent": 22.71746944644141,
+            "record_gap_pp": -1.553448282420245,
+            "equal_group_gap_pp": -2.2319994819994804,
+            "restricted_gap_pp": 2.5460877919894322,
+            "restricted_plant_records": 9,
+            "restricted_plant_denominator": 39,
+            "leave_one_group_gap_range_pp": [
+              -5.957692910128562,
+              -0.6180219326292563
+            ]
+          }
+        ],
+        "local": "Nearby words: cheeks in 38/192 rose text groups; white in 30/100 lily text groups.",
+        "check": "Love remains above background after group weighting and in the restricted period/place subset. Marriage is more sensitive to scope: its small negative full-collection gaps become positive in that subset.",
+        "claim": "The data identifies a recurring language of bodies and courtship. A marriage interpretation must be established in particular songs.",
+        "boundary": "The comparison does not measure how often floral beauty expresses obedience or resistance."
+      },
+      "evidence_level": "Quantitative pattern with comparative interpretation"
+    },
+    {
+      "id": "choice",
+      "number": "02",
+      "title": "Love, fidelity and choice",
+      "plants": [
+        "Willow",
+        "Carnation"
+      ],
+      "question": "Must a love story end in marriage?",
+      "pattern": "Romantic context and the repeated wearable form give a basis for comparing how characters use willow.",
+      "quotes": [
+        {
+          "ebba_id": "21029",
+          "start": 69,
+          "end": 72,
+          "title": "Willow Green turned into White",
+          "voice": "The narrator describes the lovers' marriage.",
+          "gloss": "After the wedding, the young man removes the sign of rejected love.",
+          "text": "They went unto the Priest with speed\nin a brave mnner as e're was seen\nWhere as they Married was indeed,\nnow he cast off the Willow Green.",
+          "date": "1678-1680",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/21029/ebba-xml-21029",
+          "preview_start": 71,
+          "preview_end": 72,
+          "preview": "Where as they Married was indeed,\nnow he cast off the Willow Green."
+        },
+        {
+          "ebba_id": "21112",
+          "start": 71,
+          "end": 74,
+          "title": "Cupids Trappan",
+          "voice": "A forsaken woman announces her response.",
+          "gloss": "She changes willow into carnation as she declares a happier future for herself.",
+          "text": "I'le swagger and rant, and i'le ne'r think upon't,\nbut bring Willow Garlands in fashion;\nAlthough for my part, my own merry heart,\nshall turn Willow into Carnation, brave boys,",
+          "date": "1681-1684",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/21112/ebba-xml-21112",
+          "preview_start": 73,
+          "preview_end": 74,
+          "preview": "Although for my part, my own merry heart,\nshall turn Willow into Carnation, brave boys,"
+        }
+      ],
+      "interpretation": "One ending resolves distress through marriage. The other speaker prefers freedom to an unfaithful husband, while explicitly valuing chastity. Removing or replacing willow turns relationship status into an action.",
+      "takeaway": "A familiar sign of disappointed love can support reconciliation or a refusal to marry. The ending matters as much as the plant name.",
+      "scholarship": "Murphy identifies reconciliation as a recurring pattern in Pepys's Marriage category. Our pair places that outcome beside chosen independence in a differently selected collection.",
+      "refs": [
+        "M",
+        "B"
+      ],
+      "detail_title": "Read the complete passages and wider context",
+      "detail": "The ending of Cupids Trappan says it is better to remain a virgin than marry a false-hearted partner (EBBA 21112, L86-95). This is independence framed through chastity, not a claim of unrestricted freedom. Bialo discusses flowers joining love, grief and gender expectations. Her willow example overlaps another song tradition in this project; the contribution here lies in distribution and comparison, not discovery of the convention. The optional narrative diagram traces this pair and A constant Wife.",
+      "optional_figure": "S02_narrative_paths",
+      "layout_cn": "先显示统计表、分母和检查结果，再放两张短原文卡片；完整原文可展开。历史解释明确说明数字支持哪一步。",
+      "link": "Explore willow and carnation",
+      "target": "Plants / willow and carnation",
+      "evidence_link": "See the willow evidence",
+      "evidence_target": "Plants / willow; Data & Patterns / #topics",
+      "supporting_data": "Love is tagged in 54 of 71 willow records (76.1%), compared with 32.5% in the comparison group. Wear occurs near willow in 13 of 34 text groups. These results point to a relationship sign that characters can wear, remove or replace.",
+      "evidence": {
+        "stats": [
+          {
+            "plant": "willow",
+            "topic": "love",
+            "plant_records": 54,
+            "plant_denominator": 71,
+            "background_records": 1844,
+            "background_denominator": 5682,
+            "plant_percent": 76.05633802816901,
+            "background_percent": 32.45336149243224,
+            "record_gap_pp": 43.602976535736765,
+            "equal_group_gap_pp": 51.77313349582256,
+            "restricted_gap_pp": 57.68049155145929,
+            "restricted_plant_records": 15,
+            "restricted_plant_denominator": 18,
+            "leave_one_group_gap_range_pp": [
+              40.56251152344077,
+              53.260924221853465
+            ]
+          }
+        ],
+        "local": "Nearby word: wear in 13/34 willow text groups.",
+        "check": "The love-topic gap remains positive with equal group weights (+51.8 points), in the restricted subset (+57.7), and when any one focal group is removed (+40.6 to +53.3).",
+        "claim": "Romantic context and the repeated wearable form give a basis for comparing how characters use willow.",
+        "boundary": "These data do not estimate what proportion of willow songs ends in marriage or independence."
+      },
+      "evidence_level": "Quantitative pattern with comparative interpretation"
+    },
+    {
+      "id": "pleasure",
+      "number": "03",
+      "title": "Pleasure and responsibility",
+      "plants": [
+        "Tobacco",
+        "Barley",
+        "Holly",
+        "Ivy"
+      ],
+      "question": "Who pays for pleasure, and who is cared for?",
+      "pattern": "Consumption is a recurring context across the collection. The song comparison asks how that pleasure is evaluated.",
+      "quotes": [
+        {
+          "ebba_id": "20099",
+          "start": 28,
+          "end": 33,
+          "title": "Oh Gramercy Penny",
+          "voice": "The narrator questions friendship bought with money.",
+          "gloss": "Tobacco and drink come with a warm welcome, provided that the visitor can pay.",
+          "text": "With money and gold in your fist for to show,\ntheyle say you are welcome most kindly:\nThey'l say that you are kindly welcome good Sir,\nTo taste any banquets that we now have here,\nTobacco , browne Ale, or strong double Beere.\nBut tis gramercy good penny, etc.",
+          "date": "1628?",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/20099/ebba-xml-20099",
+          "preview_start": 28,
+          "preview_end": 33,
+          "preview": "With money and gold in your fist for to show,\ntheyle say you are welcome most kindly:\nThey'l say that you are kindly welcome good Sir,\nTo taste any banquets that we now have here,\nTobacco , browne Ale, or strong double Beere.\nBut tis gramercy good penny, etc."
+        },
+        {
+          "ebba_id": "21918",
+          "start": 64,
+          "end": 67,
+          "title": "Looking-Glass for Drunkards",
+          "voice": "The narrator challenges the drinkers.",
+          "gloss": "Money spent on drink raises the question of who will provide for the family.",
+          "text": "What will you do when your pockets are drained,\nand all your coyn is consumed in drink;\nHow shall your family thus be maintained?\nwho shall provide for you then do you think?",
+          "date": "1674-1679",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/21918/ebba-xml-21918",
+          "preview_start": 65,
+          "preview_end": 67,
+          "preview": "and all your coyn is consumed in drink;\nHow shall your family thus be maintained?\nwho shall provide for you then do you think?"
+        }
+      ],
+      "interpretation": "Both songs question the cost of enjoyment. One exposes welcome that depends on payment; the other asks about neglected dependants. A further case makes holly and ivy signs of neighbourly kindness. Plant materials connect pleasure with money, friendship and care.",
+      "takeaway": "The plants matter as things consumed and displayed. Their social force comes from what people do with them and how the song judges those actions.",
+      "scholarship": "Lander Johnson places plants within social life and cultural nostalgia. The Christmas case adds a call to recover generous hospitality to our comparisons of payment and restraint.",
+      "refs": [
+        "L"
+      ],
+      "detail_title": "Read the complete passages and wider context",
+      "detail": "Old Christmass Returnd makes the connection explicit: holly and ivy show that people should be kind to their neighbours (EBBA 20222, L25-28). The idealized return of hospitality is the song's argument, not proof that everyone once behaved that way. Looking-Glass for Drunkards allows merriment while condemning excess and neglect (L71-77). These readings distinguish the drinkers' pleasures from the narrator's judgment.",
+      "extra_source": {
+        "label": "Read the holly and ivy passage (EBBA 20222, L25-28)",
+        "url": "https://ebba.english.ucsb.edu/ballad/20222/ebba-xml-20222"
+      },
+      "layout_cn": "先显示统计表、分母和检查结果，再放两张短原文卡片；完整原文可展开。历史解释明确说明数字支持哪一步。",
+      "link": "Compare the consumption evidence",
+      "target": "Data & Patterns / #topics; Plants / tobacco and barley",
+      "evidence_link": "See the topic comparison",
+      "evidence_target": "Data & Patterns / #topics",
+      "supporting_data": "Alcohol tags occur in 28 of 73 barley records and 21 of 59 tobacco records with topic labels, compared with about 5% in each comparison group. The pattern remains above background when related text groups receive equal weight.",
+      "evidence": {
+        "stats": [
+          {
+            "plant": "barley",
+            "topic": "alcohol",
+            "plant_records": 28,
+            "plant_denominator": 73,
+            "background_records": 288,
+            "background_denominator": 5678,
+            "plant_percent": 38.35616438356164,
+            "background_percent": 5.072208524128214,
+            "record_gap_pp": 33.283955859433426,
+            "equal_group_gap_pp": 34.23881429775514,
+            "restricted_gap_pp": 50.51313755795982,
+            "restricted_plant_records": 14,
+            "restricted_plant_denominator": 25,
+            "leave_one_group_gap_range_pp": [
+              25.69702224510256,
+              36.104262064107076
+            ]
+          },
+          {
+            "plant": "tobacco",
+            "topic": "alcohol",
+            "plant_records": 21,
+            "plant_denominator": 59,
+            "background_records": 296,
+            "background_denominator": 5694,
+            "plant_percent": 35.59322033898305,
+            "background_percent": 5.198454513523006,
+            "record_gap_pp": 30.394765825460045,
+            "equal_group_gap_pp": 36.97452048575644,
+            "restricted_gap_pp": 42.579702672510095,
+            "restricted_plant_records": 13,
+            "restricted_plant_denominator": 27,
+            "leave_one_group_gap_range_pp": [
+              26.944402629334142,
+              34.42418699591096
+            ]
+          }
+        ],
+        "local": "Nearby word: beer in 10/46 tobacco text groups.",
+        "check": "The alcohol gaps remain positive with equal group weights: barley +34.2 points; tobacco +37.0. They also remain positive in the restricted period/place subset and the leave-one-group checks.",
+        "claim": "Consumption is a recurring context across the collection. The song comparison asks how that pleasure is evaluated.",
+        "boundary": "A drinking-topic tag does not measure approval, happiness or responsible behaviour."
+      },
+      "evidence_level": "Quantitative pattern with comparative interpretation"
+    },
+    {
+      "id": "honour",
+      "number": "04",
+      "title": "Honour and who can claim it",
+      "plants": [
+        "Laurel"
+      ],
+      "question": "Who is allowed to imagine public honour?",
+      "pattern": "Military topics and crowning vocabulary support examining public recognition as a recurring setting.",
+      "quotes": [
+        {
+          "ebba_id": "21324",
+          "start": 45,
+          "end": 48,
+          "title": "The Maiden-Warrier",
+          "voice": "The woman imagines a military victory.",
+          "gloss": "She expects laurels and public recognition for victory.",
+          "text": "Let smoke arise and dim the Skies,\nWhile we do pursue the Warlike prize;\nLawrels shall Crown with true Renown,\nThe Victory in City, Court and Town.",
+          "date": "1689",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/21324/ebba-xml-21324",
+          "preview_start": 47,
+          "preview_end": 48,
+          "preview": "Lawrels shall Crown with true Renown,\nThe Victory in City, Court and Town."
+        },
+        {
+          "ebba_id": "21324",
+          "start": 66,
+          "end": 69,
+          "title": "The Maiden-Warrier",
+          "voice": "Jockey answers her wish to fight.",
+          "gloss": "Her lover praises her courage but asks her to stay at home.",
+          "text": "I thy Courage must commend,\nYet like a true entire Friend,\nI would have thee stay at home, said he,\nFor the Wars are most unfit for thee;",
+          "date": "1689",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/21324/ebba-xml-21324",
+          "preview_start": 68,
+          "preview_end": 69,
+          "preview": "I would have thee stay at home, said he,\nFor the Wars are most unfit for thee;"
+        }
+      ],
+      "interpretation": "Laurel promises recognition, but the dialogue disputes the woman's place in war. She later answers that an honourable death would make her happy. Victory is imagined rather than narrated, and the song's Scottish setting matters.",
+      "takeaway": "In this song, a familiar emblem of honour becomes part of a disagreement about who may earn it. One voice does not settle the whole song's position.",
+      "scholarship": "Lander Johnson treats plants as part of a wider social culture. Here, the corpus pattern leads to a specific argument about recognition and gender, established by the dialogue itself.",
+      "refs": [
+        "L"
+      ],
+      "detail_title": "Read the complete passages and wider context",
+      "detail": "The song dates to 1689 and uses a Scottish persona and setting. It should not be treated as evidence of an exclusively English social scene or as proof of actual women's military participation. The woman's closing response is at L84-85. The two displayed cards come from one song and are two voices in a dispute, not two independent cases.",
+      "layout_cn": "先显示统计表、分母和检查结果，再放两张短原文卡片；完整原文可展开。历史解释明确说明数字支持哪一步。",
+      "link": "Explore the laurel evidence",
+      "target": "Plants / laurel",
+      "evidence_link": "See the laurel evidence",
+      "evidence_target": "Plants / laurel; Data & Patterns / #topics",
+      "supporting_data": "Crown appears near laurel in 13 of 44 text groups. Military topics occur in 23 of 50 laurel records with topic labels (46.0%), compared with 10.9% in the comparison group. This recurring setting makes public recognition worth examining.",
+      "evidence": {
+        "stats": [
+          {
+            "plant": "laurel",
+            "topic": "military / war",
+            "plant_records": 23,
+            "plant_denominator": 50,
+            "background_records": 619,
+            "background_denominator": 5702,
+            "plant_percent": 46.0,
+            "background_percent": 10.855840056120659,
+            "record_gap_pp": 35.144159943879345,
+            "equal_group_gap_pp": 33.20781540480443,
+            "restricted_gap_pp": 29.923076923076923,
+            "restricted_plant_records": 8,
+            "restricted_plant_denominator": 20,
+            "leave_one_group_gap_range_pp": [
+              30.448507769966298,
+              37.06082661054601
+            ]
+          }
+        ],
+        "local": "Nearby word: crown in 13/44 laurel text groups.",
+        "check": "The military-topic gap remains positive with equal group weights (+33.2 points), in the restricted subset (+29.9), and after removing one focal group (+30.4 to +37.1).",
+        "claim": "Military topics and crowning vocabulary support examining public recognition as a recurring setting.",
+        "boundary": "The gender disagreement below is a reading of one song, not a corpus-wide count of women claiming military honour."
+      },
+      "evidence_level": "Quantitative pattern with comparative interpretation"
+    },
+    {
+      "id": "ceremony",
+      "number": "05",
+      "title": "Focused comparison: celebration and loss",
+      "plants": [
+        "Rosemary",
+        "Lily"
+      ],
+      "question": "Can the same virtue appear in joy and grief?",
+      "pattern": "The comparison establishes that a similar stated virtue can accompany wedding joy and funeral grief.",
+      "quotes": [
+        {
+          "ebba_id": "30019",
+          "start": 65,
+          "end": 70,
+          "title": "The Brides Good-morrow",
+          "voice": "A wedding voice addresses the bride.",
+          "gloss": "Rosemary marks the bride's virginity and accompanies a wish for a happy marriage.",
+          "text": "Young men and maids do ready stand,\nWith sweet Rosemary in their hand,\na perfect token of your virgins life:\nTo wait upon you they intend,\nUnto the Church to make an end:\nand God make thee a joyfull wedded wife.",
+          "date": "1619-1629 ?",
+          "place": "Unresolved in supplied metadata",
+          "url": "https://ebba.english.ucsb.edu/ballad/30019/ebba-xml-30019",
+          "preview_start": 66,
+          "preview_end": 67,
+          "preview": "With sweet Rosemary in their hand,\na perfect token of your virgins life:"
+        },
+        {
+          "ebba_id": "30586",
+          "start": 121,
+          "end": 124,
+          "title": "The Brides Buriall",
+          "voice": "The narrator describes the funeral.",
+          "gloss": "The lily garland marks the dead bride's virginity on her coffin.",
+          "text": "A garland fresh and faire,\nof Lillies there was made,\nIn signe of her Virginity,\nand on her Coffin laid:",
+          "date": "1601-1640 ?",
+          "place": "London",
+          "url": "https://ebba.english.ucsb.edu/ballad/30586/ebba-xml-30586",
+          "preview_start": 122,
+          "preview_end": 124,
+          "preview": "of Lillies there was made,\nIn signe of her Virginity,\nand on her Coffin laid:"
+        }
+      ],
+      "interpretation": "Wedding joy and funeral grief surround a comparable claim about virtue. The plants make that claim visible to the people attending. In the burial song, the bride also directs changes to the ceremony and asks that the wedding dinner go to the poor.",
+      "takeaway": "A plant's ceremonial role and the feeling around it can move in different directions. The social meaning is clearer here than its frequency across the collection.",
+      "scholarship": "Bialo discusses flowers joining love and mortality. This pair specifies one connection: a comparable virtue is recognized at a wedding and at a funeral.",
+      "refs": [
+        "B"
+      ],
+      "detail_title": "Read the complete passages and wider context",
+      "detail": "The bridal rosemary passage names virginity, and the lily garland does the same at the funeral. This does not mean every use of either plant has that meaning. The dying bride asks that wedding flowers strew her grave, music give way to a passing bell, and the dinner be given to poor recipients (EBBA 30586, L65-76). Her active directions matter to the interpretation. The sheet describes a bride who dies a maiden and a wife; death is not presented as a punishment for lost chastity.",
+      "layout_cn": "作为四个数据主题之后的补充对照。保留 11 条记录／5 个文本组的覆盖说明，并明确仪式含义尚未进行全库计数。",
+      "link": "Read the rosemary and lily profiles",
+      "target": "Plants / rosemary and lily",
+      "evidence_link": "See the rosemary evidence",
+      "evidence_target": "Plants / rosemary",
+      "supporting_data": "Rosemary appears in 11 records across five text groups. The small set directs us toward careful comparison of stated meanings. These two passages explicitly name virginity, using different plants at different ceremonies.",
+      "evidence": {
+        "stats": [],
+        "local": "Coverage: rosemary occurs in 11 records and five working text groups. These are plant counts, not counts of a ceremonial meaning.",
+        "check": "No corpus-wide coding of virginity or ceremonial roles has been completed. This example compares two explicitly stated uses.",
+        "claim": "The comparison establishes that a similar stated virtue can accompany wedding joy and funeral grief.",
+        "boundary": "The two sources establish possibilities; they do not show how prevalent those meanings were."
+      },
+      "evidence_level": "Focused source comparison; prevalence not measured"
+    }
+  ],
+  "song_form": {
+    "id": "song-form",
+    "title": "Refrains shape the meaning",
+    "body": "A refrain is a line or phrase that returns. In Willow Green turned into White, nine section endings prevent or end willow-wearing; a final section names the song. In Looking-Glass for Drunkards, a rebuke closes twelve seven-line groups. Repetition helps frame how the surrounding language is read.",
+    "takeaway": "Counting plant words locates repetition. Following the words around them shows whether a song welcomes, refuses or criticizes what it describes.",
+    "caption": "Written sections in two source transcriptions. Blocks show order, not musical time, loudness or measured audience response.",
+    "scholarship": "Carr discusses broadside song, tune reuse and transmission. Here we examine the written refrains and narrative turns; melodies and historical listening responses have not been analysed.",
+    "refs": [
+      "C"
+    ],
+    "fig": "S01_refrain_pattern",
+    "detail": "EBBA 21029: nine eight-line body sections, followed by a self-referential final section. EBBA 21918: twelve written rebuke endings at L7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77 and 84, across two encoded parts. Spelling variants are preserved in the source. A repeated written ending does not establish how a historical performer sang it.",
+    "layout_cn": "放在五个主题之后，作为简短的歌曲形式观察。直接显示两条重复结构带；读者可点某个段落查看原文，但完整解释要先可见。若将来加入录音，须标明来源和演唱版本。"
+  },
+  "closing": {
+    "title": "Research conclusion: what the evidence adds",
+    "body": "The analysis identifies recurring contexts of bodily description, courtship, consumption and public recognition. Version and scope checks show which comparisons persist and which change. Within those contexts, the songs use plants to praise a partner, negotiate fidelity, question the costs of pleasure or claim honour. The comparative readings explain these uses through speakers, actions and endings, while scholarship places them within historical discussions of conduct and social expectations.",
+    "takeaway": "The contribution is to connect patterns measured across the collection with the different social uses of plants inside songs. Plants help make personal feelings available for praise, pressure, reassurance and criticism.",
+    "scope": "The quantitative comparisons measure words and archive topics. The historical claims interpret selected representations; they do not measure the prevalence of obedience, chastity, gender roles or actual behaviour. The ceremony comparison is an explicit example, not a population estimate. Social interpretations remain AI-assisted and independently unvalidated.",
+    "links": [
+      {
+        "label": "Explore the data behind this interpretation",
+        "target": "Data & Patterns / index"
+      },
+      {
+        "label": "Explore all 20 plants",
+        "target": "Plants / index"
+      },
+      {
+        "label": "Read the sources",
+        "target": "Resources / source and scholarship lists"
+      }
+    ]
+  },
+  "date": "2026-11-28",
+  "comparison_method": {
+    "title": "How we compared the songs",
+    "body": "All twenty plants received the same word and topic analysis. Forty existing profile passages were checked against the original transcriptions. Seventeen records from seventeen working text groups then received complete-transcription comparative reading, using the same questions about plant action, speaker, feeling, social evaluation, ending and alternative interpretations.",
+    "selection": "The existing profiles supplied starting cases; complete-song contrasts were purposively selected to examine and complicate the patterns. Selection was exploratory and not blinded to earlier results. These sets overlap and must not be added as independent samples.",
+    "rules": [
+      "Identify the speaker and the plant's action.",
+      "Separate the surrounding feeling from the plant's role.",
+      "Record the social expectation and the words supporting it.",
+      "Check whether the outcome is promised, imagined or narrated.",
+      "Record a counter-reading and the wider context."
+    ],
+    "extra_check": "A disclosed keyword screen returned 180 plant-line hits in 117 records and 77 groups. Eight additional groups outside the original profile groups were selected in a fixed hash order for contextual inspection. These are retrieval counts, not counts of confirmed social meanings.",
+    "scope": "The complete-song cases are selected seventeenth-century records; many printing places remain unresolved. The earlier profile passages include one date interval extending beyond the century. Social readings are AI-assisted and have not received independent human validation.",
+    "link": "Open the 17-song comparison table",
+    "file": "Comparison_Table_17_Songs.html"
+  },
+  "revision": "v3: visible statistical evidence; four main quantitative themes and one focused comparison"
+}
