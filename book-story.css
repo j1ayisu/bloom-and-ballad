@@ -1,0 +1,147 @@
+/* A source-bound paper theatre, in the same 3D spread as the original book. */
+.lyric-story[hidden]{display:none!important}
+.lyric-story .intro-paper{padding:18px 25px 12px;pointer-events:none}
+.lyric-story .intro-paper a,.lyric-story button,.lyric-story .theatre-object{pointer-events:auto}
+.lyric-story .intro-kicker{font:18px/1.35 var(--mono);letter-spacing:1.5px;text-transform:uppercase;display:block;color:#697d68}
+.lyric-story .lyric-header h2{font:62px/.97 Italiana,Georgia,serif;letter-spacing:-2px;margin:12px 0 14px;color:#284b3b}
+.lyric-story .lyric-header p{font-size:21px;line-height:1.4;max-width:490px}
+.lyric-extract{margin:20px 0 18px;padding:0 0 0 17px;border-left:2px solid #b1bea4}
+.lyric-extract blockquote{font:30px/1.48 Georgia,serif;font-style:italic;letter-spacing:-.6px;color:#365642;margin:0}
+.lyric-extract button{font:inherit;color:inherit;padding:0 2px;margin:0 -2px;border:0;border-bottom:1px dashed #78987d;border-radius:0;cursor:pointer;background:none;transition:background .18s,color .18s}
+.lyric-extract button.is-active,.lyric-extract button:hover{background:var(--word-highlight,#cddcc3);color:#234637;border-bottom-style:solid}
+.lyric-extract button:focus-visible{outline:2px solid #426c57;outline-offset:4px}
+.lyric-extract figcaption{font:15px/1.45 var(--mono);letter-spacing:0;color:#78836d;margin-top:15px}
+.lyric-story .lyric-note{border-top:1px solid #aebd9c;padding-top:13px;min-height:123px}
+.lyric-story .lyric-note .intro-kicker{font-size:16px;letter-spacing:.7px;margin-bottom:7px}
+.lyric-story .lyric-note p{font-size:21px;line-height:1.4;color:#375240}
+.lyric-source{margin-top:auto;padding-top:2px;display:flex;flex-direction:column;gap:5px;font:16px/1.4 var(--mono);color:#5c755f}
+.lyric-source a{text-decoration:underline;text-underline-offset:4px}
+.lyric-source span{font:14px/1.35 DM,Arial,sans-serif;color:#7b826f}
+.theatre-title{position:absolute;left:28px;top:9px;right:0;font:125px/1 Italiana,Georgia,serif;color:#a49b6c;opacity:.25;pointer-events:none}
+.theatre-object{position:relative;height:442px;flex:none;min-height:442px;touch-action:pan-y}
+.theatre-caption{position:relative;display:flex;flex-direction:column;gap:6px;text-align:center;margin:8px 0 12px}
+.theatre-phase{font:18px/1.35 var(--mono);color:#58745d}
+.theatre-prompt{font:16px/1.35 DM,Arial,sans-serif;color:#78856e}
+.theatre-corpus{border-top:1px solid #a7b99c;padding-top:14px;display:flex;flex-wrap:wrap;gap:14px 35px}
+.theatre-corpus div{display:flex;align-items:baseline;gap:11px}
+.theatre-corpus b{font:38px/1 Italiana,Georgia,serif;color:#365c48}
+.theatre-corpus span{font:17px/1.2 DM,Arial,sans-serif;color:#65795f}
+.lyric-story .theatre-corpus p{width:100%;font:16px/1.3 var(--mono);color:#65795f;margin-top:-6px}
+.theatre-report{font:14px/1.4 var(--mono);text-decoration:underline;text-underline-offset:4px;color:#77836b;margin-top:6px;align-self:flex-end}
+.theatre-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.theatre-canvas[hidden]{display:none}
+.book-chapters{position:absolute;left:50%;bottom:12px;translate:-50% 0;z-index:8;display:flex;flex-direction:column;align-items:center;gap:9px;transition:opacity .25s;pointer-events:none;width:max-content;max-width:90%}
+.book-chapter-hint{font:13px/1.4 var(--mono);color:#647c6c;letter-spacing:.2px}
+.book-chapter-tabs{display:flex;gap:3px;padding:4px;background:#fbf8eee8;border:1px solid #a7b8a6;border-radius:24px;box-shadow:0 3px 10px #354b3112;pointer-events:auto}
+.book-chapter-tabs button{border:0;border-radius:20px;padding:8px 16px;font:14px/1.2 DM,Arial,sans-serif;color:#4c6a57;cursor:pointer;transition:background .2s,color .2s}
+.book-chapter-tabs button:hover{background:#e0e9db}.book-chapter-tabs button[aria-current="step"]{background:#365c4c;color:#fffdf4}.book-chapter-tabs button:focus-visible{outline:2px solid #345b50;outline-offset:3px}
+.book-chapters.is-away{opacity:0;visibility:hidden;pointer-events:none}.book-chapters.is-away .book-chapter-tabs{pointer-events:none}
+.has-book-chapters .scroll-cue{display:none}
+
+
+@media(max-width:760px){
+ .lyric-story.book-introduction.is-mobile{inset:0 4% 12%;display:grid;grid-template-columns:1fr;grid-template-rows:auto auto minmax(160px,1fr) auto auto auto;gap:6px;padding:16px 20px 12px;overflow:auto;overscroll-behavior:auto;border-radius:3px 18px 4px 3px;box-shadow:5px 5px 0 #e4ddc9,8px 9px 0 #d2d4bb;background:#f5efdf;pointer-events:auto}
+ .lyric-story.is-mobile .intro-paper{display:contents;position:static;width:auto;height:auto;overflow:visible}
+ .lyric-story.is-mobile .lyric-header{grid-row:1}
+ .lyric-story.is-mobile .intro-kicker{font-size:10px;letter-spacing:1.2px}
+ .lyric-story.is-mobile .lyric-header h2{font-size:35px;line-height:1.03;margin:6px 0 6px;letter-spacing:-1.1px}.lyric-story.is-mobile .lyric-header h2 br{display:none}
+ .lyric-story.is-mobile .lyric-header p{font-size:14px;line-height:1.4}
+ .lyric-story.is-mobile .lyric-extract{grid-row:2;margin:2px 0 0;padding-left:12px}
+ .lyric-story.is-mobile .lyric-extract blockquote{font-size:20px;line-height:1.45;letter-spacing:-.4px}
+ .lyric-story.is-mobile .lyric-extract figcaption{font-size:10px;line-height:1.4;margin-top:7px}
+ .lyric-story.is-mobile .theatre-object{grid-row:3;min-height:160px;height:100%;margin:-5px -15px}
+ .lyric-story.is-mobile .lyric-note{grid-row:4;min-height:90px;padding-top:10px}
+ .lyric-story.is-mobile .lyric-note .intro-kicker{font-size:10px;margin-bottom:6px}
+ .lyric-story.is-mobile .lyric-note p{font-size:14px;line-height:1.45}
+ .lyric-story.is-mobile .lyric-source{grid-row:5;padding-top:0;font-size:11px;gap:4px}
+ .lyric-story.is-mobile .lyric-source span{font-size:10px}
+ .lyric-story.is-mobile .theatre-corpus{grid-row:6;gap:3px 15px;padding-top:5px}.lyric-story.is-mobile .theatre-corpus b{font-size:24px}.lyric-story.is-mobile .theatre-corpus span{font-size:11px}.lyric-story.is-mobile .theatre-corpus div{gap:7px}.lyric-story.is-mobile .theatre-corpus p{font-size:10px;margin-top:0}
+ .lyric-story.is-mobile .theatre-title,.lyric-story.is-mobile .theatre-caption,.lyric-story.is-mobile .theatre-report{display:none}
+ .book-chapters{bottom:17px;gap:9px}.book-chapter-hint{font-size:11px}.book-chapter-tabs button{padding:9px 12px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.lyric-story *,.book-chapters *{transition:none!important}}
+/* Chapter controls remain available without a second line of instructions. */
+.lyric-story .lyric-header h2{margin-top:0}
+.lyric-story .lyric-note{min-height:96px}
+@media(max-width:760px){.lyric-story.is-mobile .lyric-note{min-height:70px}}
+
+/* A concise author-written overview followed by a source-bound example. */
+.overview-panel{display:flex;flex-direction:column;min-height:0;height:100%;animation:overview-ink .22s ease-out both}
+.overview-panel[hidden]{display:none!important}
+.lyric-story .overview-heading h2{font:56px/1.03 Italiana,Georgia,serif;letter-spacing:-1.6px;color:#284b3b;margin:0 0 20px}
+.lyric-story .overview-panel p{font:21px/1.42 DM,Arial,sans-serif;color:#3e594b}
+.lyric-story .overview-heading .overview-lead{font-size:24px;line-height:1.4}
+.overview-description{margin-top:20px!important}
+.overview-summary .overview-specimens{height:155px;margin:24px 0 20px}
+.lyric-story .overview-panel .overview-scope{font-size:22px;line-height:1.4;border-top:1px solid #aebd9c;padding-top:18px}
+.overview-scope strong{font-weight:500}
+.lyric-story .overview-examine-heading h2{font-size:44px;margin-bottom:0}
+.overview-brief-section{margin-top:22px}
+.overview-brief-section h3{font:400 32px/1.1 Italiana,Georgia,serif;letter-spacing:-.5px;color:#284b3b;margin:0 0 12px}
+.overview-summary .overview-questions{gap:13px;margin:21px 0 0}
+.overview-summary .overview-questions p{padding-left:0;border:0}
+.overview-summary .overview-questions strong{font-weight:600}
+.overview-summary .overview-page-footer{justify-content:flex-end}
+.overview-questions{display:grid;gap:15px;margin:20px 0}
+.overview-questions p{padding-left:17px;border-left:2px solid #a8bba5}
+.lyric-story .overview-panel .overview-context{font-size:20px;line-height:1.4;color:#5e7163}
+.overview-specimens{display:flex;align-items:end;justify-content:center;height:150px;margin:0 0 14px;flex-shrink:0}
+.overview-specimens img{height:100%;width:21%;object-fit:contain;margin:0 -1%;filter:drop-shadow(3px 4px 0 #718c6a12)}
+.overview-specimens img:nth-child(2n){height:92%;transform:rotate(-4deg)}
+.overview-specimens img:nth-child(3n){height:87%;transform:rotate(5deg)}
+.overview-counts{display:grid;grid-template-columns:1fr 1fr;gap:14px 22px;margin:0 0 15px;padding:14px 0;border-top:1px solid #aebd9c;border-bottom:1px solid #aebd9c}
+.overview-counts>div{display:flex;flex-direction:column-reverse;gap:4px}
+.overview-counts dd{font:38px/1 Italiana,Georgia,serif;margin:0;color:#365c48}
+.overview-counts dt{font:18px/1.25 DM,Arial,sans-serif;color:#536c5a}
+.lyric-story .overview-panel .overview-boundary{font-size:18px;line-height:1.42;color:#607364}
+.overview-methods,.overview-findings{display:grid;gap:15px;margin:4px 0 16px}
+.overview-methods h3,.overview-findings h3{font:500 23px/1.25 DM,Arial,sans-serif;color:#315844;margin:0 0 6px}
+.overview-page-footer{margin-top:auto;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:20px;font:18px/1.3 DM,Arial,sans-serif;color:#486a59}
+.overview-page-footer a,.overview-turn{border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;text-underline-offset:5px;cursor:pointer;width:max-content;max-width:100%;text-align:left}
+.overview-turn:focus-visible{outline:2px solid #426c57;outline-offset:5px}
+.lyric-story .overview-example .lyric-header h2{font-size:52px;line-height:1.02;letter-spacing:-1.6px;margin-bottom:12px}
+.lyric-story .overview-example .lyric-header p{font-size:20px;line-height:1.35}
+.overview-example .lyric-extract{margin:16px 0 14px}
+.overview-example .lyric-extract blockquote{font-size:28px;line-height:1.4}
+.overview-example .lyric-extract figcaption{margin-top:10px}
+.lyric-story .overview-example .lyric-note p{font-size:20px;line-height:1.35}
+.overview-example .lyric-source{font:17px/1.35 DM,Arial,sans-serif;gap:6px}
+.overview-example .lyric-source span{font-size:14px}
+.overview-example .theatre-object{height:434px;min-height:434px}
+.overview-case-insight{padding-top:14px;border-top:1px solid #aebd9c}
+.lyric-story .overview-case-insight p{font-size:22px;line-height:1.4}
+@keyframes overview-ink{from{opacity:0}to{opacity:1}}
+@media(max-width:760px){
+ .lyric-story.is-mobile:not([data-overview="1"]){display:block;padding:24px 22px;scrollbar-width:thin}
+ .lyric-story.is-mobile .overview-summary{height:auto;min-height:0;margin-bottom:28px}
+ .lyric-story.is-mobile .intro-paper-right .overview-summary{border-top:1px solid #b5c2a8;padding-top:25px;margin-bottom:0}
+ .lyric-story.is-mobile .overview-heading h2{font-size:37px;line-height:1.05;margin-bottom:17px;letter-spacing:-1.1px}
+ .lyric-story.is-mobile .overview-panel p{font-size:16px;line-height:1.5}
+ .lyric-story.is-mobile .overview-heading .overview-lead{font-size:18px;line-height:1.45}
+ .lyric-story.is-mobile .overview-panel .overview-scope{font-size:17px}
+ .lyric-story.is-mobile .overview-brief-section h3{font-size:29px}
+ .lyric-story.is-mobile .overview-summary .overview-questions p{padding-left:0}
+ .lyric-story.is-mobile .overview-questions{gap:17px;margin:21px 0}
+ .lyric-story.is-mobile .overview-questions p{padding-left:12px}
+ .lyric-story.is-mobile .overview-panel .overview-context{font-size:16px}
+ .lyric-story.is-mobile .overview-panel .overview-boundary{font-size:15px;line-height:1.45}
+ .lyric-story.is-mobile .overview-counts{gap:18px 10px;padding:14px 0;margin-bottom:20px}
+ .lyric-story.is-mobile .overview-counts dd{font-size:33px}.lyric-story.is-mobile .overview-counts dt{font-size:14px}
+ .lyric-story.is-mobile .overview-specimens{height:145px}
+ .lyric-story.is-mobile .overview-methods,.lyric-story.is-mobile .overview-findings{gap:22px;margin-bottom:25px}
+ .lyric-story.is-mobile .overview-methods h3,.lyric-story.is-mobile .overview-findings h3{font-size:19px;margin-bottom:8px}
+ .lyric-story.is-mobile .overview-page-footer{font-size:15px;padding-top:23px;gap:16px}
+ .lyric-story.is-mobile .overview-example{display:contents}
+ .lyric-story.is-mobile .overview-example .lyric-header h2{font-size:35px;line-height:1.03;margin:5px 0 8px}
+ .lyric-story.is-mobile .overview-example .lyric-header p{font-size:15px}
+ .lyric-story.is-mobile .overview-example .lyric-extract{margin:8px 0}
+ .lyric-story.is-mobile .overview-example .lyric-extract blockquote{font-size:21px;line-height:1.4}
+ .lyric-story.is-mobile .overview-example .lyric-extract figcaption{font-size:12px}
+ .lyric-story.is-mobile .overview-example .lyric-note{min-height:0}
+ .lyric-story.is-mobile .overview-example .lyric-note p{font-size:16px}
+ .lyric-story.is-mobile .overview-example .lyric-source{font-size:14px;gap:7px;margin-top:10px}
+ .lyric-story.is-mobile .overview-example .lyric-source span{font-size:12px}
+ .lyric-story.is-mobile .overview-case-insight{grid-row:6;padding-top:15px;margin-top:9px}
+ .lyric-story.is-mobile .overview-example .overview-page-footer{grid-row:7;padding-top:12px}
+ .lyric-story.is-mobile[data-overview="1"]{grid-template-rows:max-content max-content 190px max-content max-content max-content max-content;align-content:start;gap:5px}
+}

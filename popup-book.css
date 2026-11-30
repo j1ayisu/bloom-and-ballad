@@ -1,0 +1,54 @@
+/* A quiet full-window stage. The headline is physically behind the transparent 3D canvas. */
+body.home-view{padding:14px;background:#b6d1c9;overflow-x:clip;overflow-y:auto}
+body.home-view::after{content:"";display:block;height:calc(var(--book-scroll-length,0px) + 100dvh - 28px);pointer-events:none}
+.home-view .site-shell{position:fixed;inset:14px;width:auto;max-width:none;min-height:0;height:calc(100dvh - 28px);margin:0;border-radius:30px;background:#f8f5ed;overflow:hidden}
+.home-view .site-header,.home-view footer{display:none}
+.home-view main,.home-view #garden{height:100%;min-height:0}
+#garden{position:relative;isolation:isolate;animation:none}
+.book-heading{position:absolute;z-index:0;left:0;right:0;top:5%;text-align:center;pointer-events:none;font-family:Italiana,Georgia,serif;font-weight:400;font-size:clamp(60px,9.7vw,168px);line-height:1;letter-spacing:-.06em;white-space:nowrap;color:#9b8544;transform:scaleY(1.65);transform-origin:center top}
+#popup-book{position:absolute;inset:0;z-index:1;touch-action:pan-y pinch-zoom}
+.book-canvas{display:block;width:100%;height:100%;touch-action:pan-y pinch-zoom;cursor:grab;outline-offset:-8px}
+
+.book-controls{position:absolute;right:26px;bottom:24px;z-index:3;display:flex;gap:9px;transform:translateZ(1px)}
+.book-controls button{height:42px;width:42px;display:grid;place-items:center;border-radius:50%;border:1px solid #738d7c;background:#f8f5edc7;color:#466451;transition:background .2s,transform .2s;backdrop-filter:blur(8px)}
+.book-controls button:hover{background:#e0e8d9;transform:translateY(-2px)}
+.book-controls svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.35}
+#book-toggle[data-open="false"] .book-icon-close{display:none}#book-toggle[data-open="true"] .book-icon-open{display:none}
+#book-access{position:absolute;inset:0;pointer-events:none;z-index:4}
+#book-access button{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+.book-static{position:absolute;inset:20% 7% 9%;border:14px solid #5b7a60;border-bottom-width:23px;border-radius:7px;background:#ede5d1;box-shadow:0 25px 35px #3f5c4225;display:grid;grid-template-columns:repeat(5,1fr);transform:perspective(1000px) rotateX(20deg);overflow:hidden}
+.book-static button{padding:0;min-width:0;min-height:0}.book-static svg{width:100%;height:100%;stroke:none}.book-fallback canvas{display:none}
+@media(min-aspect-ratio:2/1){.book-heading{top:2%;font-size:8.5vw;transform:scaleY(1.5)}}
+@media(max-width:700px){body.home-view{padding:9px}.home-view .site-shell{height:calc(100dvh - 18px);border-radius:24px}.book-heading{white-space:normal;left:7%;right:7%;top:22.5%;font-size:clamp(52px,13.7vw,86px);line-height:.98;letter-spacing:-.055em;transform:scaleY(1.5)}.book-controls{bottom:22px;right:20px}.book-controls button{width:42px;height:42px}.book-static{inset:35% 5% 19%;grid-template-columns:repeat(5,1fr);border-width:8px;border-bottom-width:15px}}
+@media(prefers-reduced-motion:reduce){.book-controls button{transition:none}}
+.book-controls.in-card-story #book-toggle{opacity:0;pointer-events:none;visibility:hidden}
+.scroll-cue{position:absolute;z-index:2;bottom:28px;left:50%;width:19px;height:30px;border:1px solid #738d7c;border-radius:14px;pointer-events:none;transform:translateX(-50%)}
+.scroll-cue span{display:block;width:2px;height:6px;background:#738d7c;margin:6px auto;border-radius:2px;animation:scroll-tick 1.8s ease-in-out infinite}
+@keyframes scroll-tick{0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(7px);opacity:1}}
+.card-progress{position:absolute;z-index:3;bottom:27px;left:50%;display:flex;gap:2px;transform:translateX(-50%) translateZ(1px);opacity:0;pointer-events:none;transition:opacity .35s}
+.card-progress.is-visible{opacity:1;pointer-events:auto}
+.card-progress button{width:16px;height:30px;padding:0;display:grid;place-items:center;background:none;border:none;cursor:pointer}
+.card-progress button span{width:2px;height:7px;background:#9aab9e;transition:height .25s,background .25s}
+.card-progress button.active span{height:20px;background:#466451}
+.card-progress button:focus-visible{outline:1px solid #466451;border-radius:4px}
+.motion-status{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+@media(max-width:700px){.home-view .site-shell{inset:9px}body.home-view::after{height:calc(var(--book-scroll-length,0px) + 100dvh - 18px)}.card-progress{bottom:22px;gap:1px;left:43%}.card-progress button{width:11px}.scroll-cue{bottom:25px}}
+
+/* Quiet two-line garden notes. The leader ends at the selected paper plant. */
+.plant-note-layer{position:absolute;inset:0;z-index:5;pointer-events:none}
+.plant-note-layer[hidden]{display:none}
+.plant-note-leader{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#fcfaf5;stroke-width:2;filter:drop-shadow(0 1px 1px #35594f55);pointer-events:none}
+.plant-note-leader circle{fill:#91aa85;stroke:#fcfaf5;stroke-width:1.8}
+.plant-note{position:absolute;top:0;left:0;width:max-content;max-width:calc(100% - 32px);padding:11px 14px 12px;border:1px solid #637f86;border-radius:11px;background:#fcfaf5;color:#20363c;box-shadow:0 5px 18px #294c3f0d;pointer-events:auto;font-family:'DM Mono',monospace;line-height:1.45;cursor:default;animation:note-appear .16s ease-out}
+.plant-note strong{display:block;font-size:16px;font-weight:500;letter-spacing:.025em}
+.plant-note span{display:block;margin-top:2px;font-size:14px;white-space:nowrap}
+.plant-note.is-keyboard{outline:2px solid #637f86;outline-offset:3px}
+.card-open-access{position:absolute;z-index:4;left:24px;bottom:24px;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.card-open-access:focus-visible{clip-path:none;width:auto;height:auto;padding:10px 15px;border:1px solid #637f86;border-radius:11px;background:#fcfaf5;color:#20363c;font:14px 'DM Mono',monospace}
+.fallback-browse{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);font-size:16px;color:#345d4d}
+@keyframes note-appear{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.plant-note{animation:none}}
+
+/* The paper may overlap the header, while transparent pixels pass through clicks. */
+.book-canvas{pointer-events:none}.book-interaction{position:absolute;inset:0;cursor:grab;touch-action:pan-y pinch-zoom}

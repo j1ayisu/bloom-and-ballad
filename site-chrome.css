@@ -1,0 +1,75 @@
+/* Shared blue-green navigation, controls and the footer outside the paper. */
+:root{--accent:#397d82;--accent-strong:#2c686e;--accent-soft:#e0edeb;--site-ground:#b8d5d1;--ui-ink:#30494c;--ui-line:#aac7c6;--ui-font:DM,Arial,sans-serif}
+html{background:var(--site-ground)}
+body,body.home-view,body.atlas-view,body:not(.home-view){background:var(--site-ground);padding:14px;--ink:var(--ui-ink);--plum:var(--accent);--olive:var(--accent);--atlas-ink:var(--accent-strong);--atlas-soft:#586e70;--atlas-line:#d0ddda}
+body .site-shell,body.home-view .site-shell,body.atlas-view .site-shell{display:flow-root;width:100%;max-width:1480px;margin:0 auto;border-radius:28px;min-height:calc(100dvh - 28px)}
+
+/* A floating capsule; the current section is a cream paper pill. */
+body .site-shell .site-header{--nav-ground:#3f6f74;--nav-paper:#faf8f1;box-sizing:border-box;width:calc(100% - 80px);max-width:1180px;height:60px;top:14px;margin:16px auto 0;padding:0 9px 0 20px;gap:24px;border:1px solid #ffffff14;border-radius:999px;background:var(--nav-ground);box-shadow:0 4px 14px rgb(44 104 110 / 9%),0 1px 3px rgb(44 104 110 / 4%);font-family:var(--ui-font)}
+body .site-header .brand{min-width:0;gap:10px;flex-shrink:0;color:var(--nav-paper)}
+body .site-header .brand>span{font:500 17px/1.2 var(--ui-font);letter-spacing:-.3px;color:inherit}
+body .site-header .brand-mark{display:block;flex-shrink:0;width:30px;height:38px;background:var(--nav-paper);-webkit-mask:url("assets/bloom-ballad-icon.png") center/contain no-repeat;mask:url("assets/bloom-ballad-icon.png") center/contain no-repeat}
+body .site-header .desktop-nav{margin-left:auto;gap:4px;font:400 15px/1.4 var(--ui-font);letter-spacing:0;text-transform:none}
+body .site-header .desktop-nav a{position:relative;display:flex;align-items:center;min-height:42px;padding:10px 16px!important;margin:0;border:0!important;border-radius:999px;background:none;color:#e3efeb;font:inherit;text-transform:none;letter-spacing:0;transition:color .2s,background-color .2s}
+body .site-header .desktop-nav a:hover{color:var(--nav-paper);background:#ffffff16}
+body .site-header .desktop-nav a.active{color:var(--accent-strong);background:var(--nav-paper);font-weight:500}
+body .site-header .desktop-nav a.active:after{display:none}
+body .site-header .icon-button{width:42px;height:42px;flex-shrink:0;padding:10px;margin:0;border:0;border-radius:50%;color:var(--nav-paper);background:none}
+body .site-header .icon-button:hover{background:#ffffff16}
+body .site-header .icon-button svg{width:20px;height:20px}
+body .site-header :is(a,button):focus-visible{outline:2px solid var(--nav-paper);outline-offset:3px}
+
+/* The footer belongs to the blue-green outer canvas, not the paper panel. */
+body>.site-footer,body.home-view>.site-footer,body.atlas-view>.site-footer{display:grid;grid-template-columns:1fr 1fr;width:calc(100% - 80px);max-width:1400px;margin:0 auto;padding:48px 0 20px;gap:28px 56px;border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ui-ink);font-family:var(--ui-font)}
+body>.site-footer .footer-brand{font:500 27px/1.2 var(--ui-font);letter-spacing:-.6px;color:var(--accent-strong)}
+body>.site-footer .footer-brand i{font:inherit}
+body>.site-footer .footer-intro p{font:15px/1.65 var(--ui-font);margin-top:14px;color:#405f62}
+body>.site-footer nav{font:400 15px/1.5 var(--ui-font);gap:14px 32px;justify-self:end}
+body>.site-footer a:hover{color:var(--accent-strong)}
+body>.site-footer .footer-colophon{border-top:1px solid #91b9b7;padding-top:20px;font:14px/1.5 var(--ui-font);color:#405f62;align-items:flex-end}
+
+/* UI accents share the same ink; botanical artwork keeps its own colours. */
+body .primary,body .atlas-pill.solid,body .site-shell .segmented button.active,body .book-chapter-tabs button[aria-current="step"]{background:var(--accent);border-color:var(--accent);color:#fffefa}
+body .primary:hover,body .atlas-pill.solid:hover{background:var(--accent-strong);border-color:var(--accent-strong)}
+body .site-shell .segmented button{font:15px/1.4 var(--ui-font);text-transform:none;letter-spacing:0}
+body .outline,body .atlas-pill:not(.solid){border-color:#7fa4a5;color:var(--accent-strong)}
+body .outline:hover,body .atlas-pill:not(.solid):hover,body .segmented button:not(.active):hover{background:var(--accent-soft)}
+body .book-chapter-tabs{border-color:var(--ui-line)}
+body .book-chapter-tabs button{color:var(--accent-strong)}
+body .book-chapter-tabs button:hover{background:var(--accent-soft)}
+body .book-controls button{color:var(--accent-strong);border-color:#8eaeae}
+body .card-progress button.active span{background:var(--accent)}
+body .atlas-page-index nav a[aria-current],body .reading-option.active{background:var(--accent-soft);color:var(--accent-strong);border-color:var(--accent)}
+body .atlas-text-link,body .report-ref,body .atlas-context summary,body .atlas-chart-enlarge{color:var(--accent-strong);border-color:#99b6b5}
+body .bar-fill,body .atlas-word-bar b{background:#74a4a4}
+body .bar-row:hover .bar-fill,body .atlas-word-bar:hover b{background:var(--accent)}
+body .atlas-word-bar,body .atlas-word-cloud button,body .atlas-chart-box .atlas-chart-title{color:var(--accent-strong)}
+body .atlas-synthesis{background:var(--accent-soft)}
+body .atlas-synthesis h3{color:var(--accent-strong)}
+body :is(button,a,input,select,canvas):focus-visible{outline-color:var(--accent-strong)}
+
+@media(max-width:1200px){body .site-shell .site-header{width:calc(100% - 56px);gap:16px}body .site-header .desktop-nav{gap:2px;font-size:14px}body .site-header .desktop-nav a{padding:10px 13px!important}}
+@media(max-width:1100px){
+ body .site-header .desktop-nav{display:none;position:absolute;top:calc(100% + 8px);left:auto;right:0;width:min(440px,100%);margin:0;padding:18px 22px;gap:8px 16px;background:var(--nav-ground);border:1px solid #ffffff14;border-radius:12px;box-shadow:0 10px 30px #34676b14;font:400 15px/1.4 var(--ui-font)}
+ body .site-header .desktop-nav.open{display:grid;grid-template-columns:1fr 1fr}
+ body .site-header .desktop-nav a{padding:10px 12px!important;border-radius:999px}
+ body .site-header .desktop-nav a.active:after{display:none}
+ body .site-header .menu-button{display:grid;margin-left:auto}
+}
+@media(max-width:760px){
+ body,body.home-view,body.atlas-view,body:not(.home-view){padding:9px}
+ body .site-shell,body.home-view .site-shell,body.atlas-view .site-shell{border-radius:22px;min-height:calc(100dvh - 18px)}
+ body .site-shell .site-header{width:calc(100% - 36px);height:54px;top:10px;margin:12px auto 0;padding:0 6px 0 12px;gap:5px;border-radius:999px}
+ body .site-header .brand{gap:7px}body .site-header .brand>span{font-size:15px}body .site-header .brand-mark{width:26px;height:33px}
+ body .site-header .desktop-nav{padding:12px 16px;gap:5px 16px;font-size:14px}
+ body .site-header .menu-button{width:36px;height:40px;padding:8px}
+ body>.site-footer,body.home-view>.site-footer,body.atlas-view>.site-footer{width:calc(100% - 36px);grid-template-columns:1fr;padding:34px 0 18px;gap:28px}
+ body>.site-footer nav{justify-self:stretch;gap:15px 20px}
+ body>.site-footer .footer-brand{font-size:25px}
+ body>.site-footer .footer-colophon{align-items:flex-start}
+}
+
+body .book-chapter-tabs button[aria-current="step"]:hover{background:var(--accent);color:#fffefa}
+
+/* The immersive homepage ends with the book; research pages keep the footer. */
+body.home-view>.site-footer{display:none}
