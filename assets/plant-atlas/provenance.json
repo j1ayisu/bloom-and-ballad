@@ -1,0 +1,248 @@
+{
+  "source": "User supplied Plant-Atlas-Design.pdf",
+  "conversion": "Original embedded artwork, lossless WebP; no recolouring or redrawing",
+  "images": [
+    {
+      "plant": "collection-bouquet",
+      "file": "collection-bouquet.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.f957a5b26a76da585cab29bb9ceda707",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "apple",
+      "file": "apple.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.a16161f768148f7a3a902849ab0731a3",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "barley",
+      "file": "barley.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.841008aaf3c7acd17b4cee812136579a",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "carnation",
+      "file": "carnation.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.03fce96c57d4a3a299f78d48c0a0a05f",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "hemp",
+      "file": "hemp.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.f6f949578fb03e63807b75dfbd7fa2c7",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "holly",
+      "file": "holly.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.af4641a5df61d63257c99a307597a112",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "ivy",
+      "file": "ivy.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.4609625b73fa923b54ee0bdf5f85920e",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "laurel",
+      "file": "laurel.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.8319928d414db274351c37c4156204c8",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "lily",
+      "file": "lily.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.8a0ec41e6410a0fbadc004c3348cbe5d",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "marigold",
+      "file": "marigold.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.2387a9367152fc22c9af1835613dec6f",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "myrtle",
+      "file": "myrtle.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.7eb0a166f64542a5d396ead3b05da146",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "oak",
+      "file": "oak.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.2cbe0817323d35d9b56bbe53c6fc86d7",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "oat",
+      "file": "oat.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.89832701442bb6fc2a0416a2ed981a46",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "primrose",
+      "file": "primrose.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.b5c0371e7f193d6fe9a75d505af16b6b",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "rose",
+      "file": "rose.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.959ccacf6ee266d9585b5d0003c754bf",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "rosemary",
+      "file": "rosemary.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.fbcf454750f1d01acb4c5598ce99c175",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "tobacco",
+      "file": "tobacco.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.f3b278c303b7fae1ed80e98ad93b4493",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "vine",
+      "file": "vine.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.eb9ff32edd3a808f8517a37a28d4ca5a",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "violet",
+      "file": "violet.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.7a0994a2b07cecf8a67072e006b66fd2",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "wheat",
+      "file": "wheat.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.4ca748e47b2a63b5438950d2262aa8e1",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "willow",
+      "file": "willow.webp",
+      "source_page": 2,
+      "pdf_image": "FormXob.0293b9914f1544af441a41b619c5223e",
+      "size": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "plant": "rose",
+      "file": "rose-profile.webp",
+      "source_page": 3,
+      "pdf_image": "FormXob.b1b50a09c4c15d1b1b4261f9747cf2a0.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA"
+    }
+  ]
+}
