@@ -1,0 +1,26 @@
+Flat botanical illustrations — generated with the built-in image_gen tool for Bloom & Ballad.
+The user-supplied floral poster image was used as a visual style reference only.
+These flat illustrations are artistic interpretations, not botanical identifications.
+Asset: botanical-flat-atlas.png (1122 × 1402 pixels, transparent RGBA).
+The full generation prompt is retained in illustration-prompt.json.
+Atlas: four columns, five rows, left to right:
+rose, willow, lily, barley;
+oak, wheat, tobacco, vine;
+laurel, apple, myrtle, hemp;
+violet, holly, oat, marigold;
+carnation, ivy, primrose, rosemary.
+
+
+PAPER GARDEN REVISION — 23 November 2026
+Asset: popup-paper-atlas.png
+Created with the built-in image_gen tool from the user-supplied pop-up garden reference.
+One transparent six-part atlas: willow, rose, lily, decorative foliage, myrtle-like white flowers and violet.
+Exact prompt: popup-paper-prompt.json.
+The original illustration atlas remains in use for other specimens and the plant index.
+These are decorative interpretations, not botanical specimen identification guides.
+
+USER-SUPPLIED PARTS REVISION
+The pop-up garden now uses 18 original supplied PNG components (04 through 21).
+They were copied without alteration from popup-book-parts-v1/png.
+Selection and dimensions: popup-parts/selection.json. No new images generated in this revision.
+Generic scenic flowers and foliage are not assigned database species names.
