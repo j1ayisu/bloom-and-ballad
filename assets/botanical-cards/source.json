@@ -1,0 +1,186 @@
+{
+  "source": "User-supplied botanical-cards-v1/png",
+  "originals_preserved": true,
+  "cards": [
+    {
+      "plant": "rose",
+      "file": "01-rose.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "268121fd52f6d5f0cfbc8012667c25bb556b1665c89229b68cbcd18ff053e26a"
+    },
+    {
+      "plant": "lily",
+      "file": "02-lily.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "41954518ebdc305c4cafbd8b4ee01b1f64e52e5b5c908953c08d049f54f9e5d6"
+    },
+    {
+      "plant": "barley",
+      "file": "03-barley.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "10280ec98d06fff47145dd401acfab8b3b85c3702fddadbe3b9c80be8419ea86"
+    },
+    {
+      "plant": "oak",
+      "file": "04-oak.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "29a6dee3c788ff5f5fb0446b953a93dd01af6a03650231e8e34eefe5bb519a01"
+    },
+    {
+      "plant": "wheat",
+      "file": "05-wheat.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "8bb8fcb9b8893abfad3354a4341df2efacbdaf46c2259e5779fc2f25046fef61"
+    },
+    {
+      "plant": "willow",
+      "file": "06-willow.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "001667467e6a90423f2ba03417a975d3b56c2c6ecc8459754bb372871e4bffac"
+    },
+    {
+      "plant": "tobacco",
+      "file": "07-tobacco.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "1ea006852ba13a01580dbf656fea90b572d9abbb7dc85d2a7724fd2240b92d38"
+    },
+    {
+      "plant": "vine",
+      "file": "08-vine.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "42434e44c25b7148422536072b771afdc2f3f2e45e72b9e4b515d890299d4c14"
+    },
+    {
+      "plant": "laurel",
+      "file": "09-laurel.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "879d89c59a13bd1f6e2bda2f23e979e948216c7ed56d8e20a422c1282674ad5c"
+    },
+    {
+      "plant": "apple",
+      "file": "10-apple.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "b3ee3d074d68bfd987f1e4435ebf0ca4141de417b1e1ced5774a5a5906c909e7"
+    },
+    {
+      "plant": "myrtle",
+      "file": "11-myrtle.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "20cb1e5bf95e9d7ee391886dceaea6e033bfd7e51e90f8f5a957b406226529d8"
+    },
+    {
+      "plant": "hemp",
+      "file": "12-hemp.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "793da68936698089345de6c744ce1475cefd8997e220e809d17e62797d85855a"
+    },
+    {
+      "plant": "violet",
+      "file": "13-violet.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "c1095ac8706bd4eb47809f5bac1f628ad7afa55f2ea2df7cdc4b7b54afc134c1"
+    },
+    {
+      "plant": "holly",
+      "file": "14-holly.png",
+      "size": [
+        1046,
+        1504
+      ],
+      "sha256": "b3fae2ba3beed16ed68a691895bcc06f2b4402ba10e5f989a52d3c09832b4706"
+    },
+    {
+      "plant": "oat",
+      "file": "15-oat.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "b7d68065faa88d2cd3a2d736b3625ad57e9fa0f4ab67549dda8b7aeecbcb3ebe"
+    },
+    {
+      "plant": "marigold",
+      "file": "16-marigold.png",
+      "size": [
+        1046,
+        1503
+      ],
+      "sha256": "0795bf329b3be3ca9b18965cccbaca99a553201f3636c09e43495b75b7309468"
+    },
+    {
+      "plant": "carnation",
+      "file": "17-carnation.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "6f70efee6f21431c5d925addb27594301d4df7078f1887e59f80aa65c2d179e9"
+    },
+    {
+      "plant": "ivy",
+      "file": "18-ivy.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "8f8e78db941ee84f1791a9b10064bf0c95c77fbef41c65d81ead2ae284fb0b89"
+    },
+    {
+      "plant": "primrose",
+      "file": "19-primrose.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "8a99a3948d9842e436a2bc6da3bd5c95292051054ce38cb91ed9dbb2a93f8356"
+    },
+    {
+      "plant": "rosemary",
+      "file": "20-rosemary.png",
+      "size": [
+        1045,
+        1505
+      ],
+      "sha256": "6258ee6c61479a1e45a36338cd8d926a2582a0dba58cd7f5ab9be289867fc1f0"
+    }
+  ]
+}
