@@ -1,0 +1,26 @@
+{
+  "catalogue_records": 5818,
+  "catalogue_with_keywords": 5761,
+  "catalogue_missing_keywords": 57,
+  "verse_records": 5810,
+  "eligible_labeled_verse_records": 5753,
+  "working_groups_all": 4008,
+  "retained_plant_records": 929,
+  "retained_plant_labeled": 920,
+  "retained_plant_missing": 9,
+  "missing_plant_record_ids": [
+    "21677",
+    "21684",
+    "22221",
+    "22242",
+    "22283",
+    "22287",
+    "22440",
+    "22462",
+    "32506"
+  ],
+  "taxonomy_size": 52,
+  "primary_unit": "catalogue record with recovered verse and at least one archive keyword",
+  "baseline": "Other labeled verse records, excluding EVERY member of ANY working group containing the focal plant in the frozen audit.",
+  "strict_scope": "Provisional England/1601-1700 metadata subset; not newly adjudicated dates or places."
+}

@@ -1,0 +1,623 @@
+[
+  {
+    "catalogue_refrain": [
+      "Ding dong, ding dong, ding / (dong, / My Phillida is dead: / Ile sticke a branch of Willowes / At my farie Phillis head. [with variations in last stanza]"
+    ],
+    "date_raw": "1627?",
+    "ebba_id": "20015",
+    "event_kind_counts": {
+      "cue": 11,
+      "written": 2
+    },
+    "events": [
+      {
+        "display_kind": "written",
+        "interpretive_function": "Mourning and a willow branch at the beloved's head.",
+        "line_end": 8,
+        "line_ids": [
+          "20015:L5",
+          "20015:L6",
+          "20015:L7",
+          "20015:L8"
+        ],
+        "line_start": 5,
+        "note": "",
+        "original_text": "Ding dong, ding dong, ding dong,\nMy Phillida is dead:\nIle sticke a branch of Willowes\nAt my farie Phillis head.",
+        "source_tei_groups": [
+          "20015:S1"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 13,
+        "line_ids": [
+          "20015:L13"
+        ],
+        "line_start": 13,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S2"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 18,
+        "line_ids": [
+          "20015:L18"
+        ],
+        "line_start": 18,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S3"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 23,
+        "line_ids": [
+          "20015:L23"
+        ],
+        "line_start": 23,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S4"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 28,
+        "line_ids": [
+          "20015:L28"
+        ],
+        "line_start": 28,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S5"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 33,
+        "line_ids": [
+          "20015:L33"
+        ],
+        "line_start": 33,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S6"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 38,
+        "line_ids": [
+          "20015:L38"
+        ],
+        "line_start": 38,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S7"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 43,
+        "line_ids": [
+          "20015:L43"
+        ],
+        "line_start": 43,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S8"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 48,
+        "line_ids": [
+          "20015:L48"
+        ],
+        "line_start": 48,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S9"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 53,
+        "line_ids": [
+          "20015:L53"
+        ],
+        "line_start": 53,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S10"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 58,
+        "line_ids": [
+          "20015:L58"
+        ],
+        "line_start": 58,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S11"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the displayed knell refrain.",
+        "line_end": 63,
+        "line_ids": [
+          "20015:L63"
+        ],
+        "line_start": 63,
+        "note": "The transcription renders the printed abbreviation as etc.; no omitted words are inserted into the lexical counts.",
+        "original_text": "Ding dong, etc.",
+        "source_tei_groups": [
+          "20015:S12"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "The closing refrain repeats the death and willow imagery.",
+        "line_end": 71,
+        "line_ids": [
+          "20015:L68",
+          "20015:L69",
+          "20015:L70",
+          "20015:L71"
+        ],
+        "line_start": 68,
+        "note": "",
+        "original_text": "Ding dong, ding dong, ding dong,\nMy Phillida is dead:\nIle sticke a branch of Willowes\nAt my faiie Phillis head.",
+        "source_tei_groups": [
+          "20015:S13"
+        ]
+      }
+    ],
+    "facsimile_url": "https://ebba.english.ucsb.edu/ballad/20015/image",
+    "finding": "Two written-out willow-name tokens accompany thirteen printed refrain entries: two full endings and eleven abbreviation cues. Lexical occurrence counts describe the preserved wording, while the cues document a repeated song-form instruction.",
+    "primary_corpus_willow_occurrences": 2,
+    "publication_place": "London",
+    "qualification": "The opening briefly mentions seeking a new love; the printed lament then sustains burial and remembrance imagery. Neither this tension nor thirteen cues establishes exactly how often a historical singer performed the refrain.",
+    "reviewer": "Assistant source reading, checked against saved original transcription; not independent human annotation.",
+    "short_title": "A Lovers Lamentation",
+    "source_url": "https://ebba.english.ucsb.edu/ballad/20015/xml",
+    "standard_tune_status": "unidentified_or_unlinked_entry",
+    "title": "A Louers Lamentation to his faire Phillida.",
+    "tune_instruction": [
+      "To new Tune."
+    ],
+    "working_group": "20015"
+  },
+  {
+    "catalogue_refrain": [
+      "Take pitty, quoth she, / some gentle body, / Give me the Willow garland, / for none will have me. [with variations]"
+    ],
+    "date_raw": "1674-1679",
+    "ebba_id": "21096",
+    "event_kind_counts": {
+      "changed": 2,
+      "cue": 7,
+      "damaged": 1,
+      "written": 3
+    },
+    "events": [
+      {
+        "display_kind": "written",
+        "interpretive_function": "A request for pity and a willow garland.",
+        "line_end": 14,
+        "line_ids": [
+          "21096:L11",
+          "21096:L12",
+          "21096:L13",
+          "21096:L14"
+        ],
+        "line_start": 11,
+        "note": "",
+        "original_text": "Take pitty, quoth she,\nsome gentle body,\nGive me the Willow-garland,\nfor none will have me.",
+        "source_tei_groups": [
+          "21096:S1"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 25,
+        "line_ids": [
+          "21096:L25"
+        ],
+        "line_start": 25,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S2"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 36,
+        "line_ids": [
+          "21096:L36"
+        ],
+        "line_start": 36,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S3"
+        ]
+      },
+      {
+        "display_kind": "damaged",
+        "interpretive_function": "The pity/garland refrain is written out with supplied letters.",
+        "line_end": 50,
+        "line_ids": [
+          "21096:L47",
+          "21096:L48",
+          "21096:L49",
+          "21096:L50"
+        ],
+        "line_start": 47,
+        "note": "w[i]l[l][ow] at L49 is editorially restored in the transcription and absent from the V6 contiguous-name match set.",
+        "original_text": "Take pitty, quoth she,\nsome gentle body,\nGive me the w[i]l[l][ow]-garland,\nfor none will have me.",
+        "source_tei_groups": [
+          "21096:S4"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 61,
+        "line_ids": [
+          "21096:L61"
+        ],
+        "line_start": 61,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S5"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 72,
+        "line_ids": [
+          "21096:L72"
+        ],
+        "line_start": 72,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S6"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 83,
+        "line_ids": [
+          "21096:L83"
+        ],
+        "line_start": 83,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S7"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 94,
+        "line_ids": [
+          "21096:L94"
+        ],
+        "line_start": 94,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S8"
+        ]
+      },
+      {
+        "display_kind": "cue",
+        "interpretive_function": "Abbreviation refers back to the pity/garland refrain.",
+        "line_end": 105,
+        "line_ids": [
+          "21096:L105"
+        ],
+        "line_start": 105,
+        "note": "",
+        "original_text": "Take pitty, etc.",
+        "source_tei_groups": [
+          "21096:S9"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "The request changes to a willow garland OR marriage.",
+        "line_end": 118,
+        "line_ids": [
+          "21096:L116",
+          "21096:L117",
+          "21096:L118"
+        ],
+        "line_start": 116,
+        "note": "The TEI splits this ending across two line groups at a printed column break; it is joined explicitly for this case reading.",
+        "original_text": "And therefore, quoth she, some gentle body,\nMake me a willow Garland,\nor else marry me.",
+        "source_tei_groups": [
+          "21096:S10",
+          "21096:S11"
+        ]
+      },
+      {
+        "display_kind": "changed",
+        "interpretive_function": "A reciprocal agreement replaces the request for pity.",
+        "line_end": 132,
+        "line_ids": [
+          "21096:L129",
+          "21096:L130",
+          "21096:L131",
+          "21096:L132"
+        ],
+        "line_start": 129,
+        "note": "",
+        "original_text": "Your Servant, quoth she,\nmy Ture-Love, quoth he,\nClap hands on the bargain,\nand so we'l agree.",
+        "source_tei_groups": [
+          "21096:S12"
+        ]
+      },
+      {
+        "display_kind": "changed",
+        "interpretive_function": "The narrator describes agreement between the spouses.",
+        "line_end": 146,
+        "line_ids": [
+          "21096:L143",
+          "21096:L144",
+          "21096:L145",
+          "21096:L146"
+        ],
+        "line_start": 143,
+        "note": "",
+        "original_text": "Her Husband is kind,\nthey are both of a mind,\nAccording as Nature,\nand Love doth them bind.",
+        "source_tei_groups": [
+          "21096:S13"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "The woman says farewell to willow after marriage.",
+        "line_end": 150,
+        "line_ids": [
+          "21096:L147",
+          "21096:L148",
+          "21096:L149",
+          "21096:L150"
+        ],
+        "line_start": 147,
+        "note": "A separate short closing passage, not assumed to be a full stanza.",
+        "original_text": "Farewell now, quoth she,\nto the green Willow-tree,\nI have got a Husband\nthat well pleaseth me.",
+        "source_tei_groups": [
+          "21096:S14"
+        ]
+      }
+    ],
+    "facsimile_url": "https://ebba.english.ucsb.edu/ballad/21096/image",
+    "finding": "Seven abbreviated returns to the pity refrain sit among fully written and changing endings. The final farewell to willow changes the action associated with the emblem. A stable plant association can participate in a changing narrative.",
+    "primary_corpus_willow_occurrences": 3,
+    "publication_place": "",
+    "qualification": "The selected passages include a damaged, editorially restored willow word, replacement endings without willow, and a separate coda. The chart is a sequence of documented endings/cues, not a count of equally sized stanzas.",
+    "reviewer": "Assistant source reading, checked against saved original transcription; not independent human annotation.",
+    "short_title": "Give me the Willow-Garland",
+    "source_url": "https://ebba.english.ucsb.edu/ballad/21096/xml",
+    "standard_tune_status": "unidentified_or_unlinked_entry",
+    "title": "Give me the VVillow-Garland; / Or, The Maidens Former Fear, and Latter Comfort. / At first she for a Husband made great moan, / But at the last she found a loving one.",
+    "tune_instruction": [
+      "To a dainty new tune, called, Give me the Willow Garland."
+    ],
+    "working_group": "21096"
+  },
+  {
+    "catalogue_refrain": [
+      "thou shalt not wear the Willow Green. [with variations]"
+    ],
+    "date_raw": "1678-1680",
+    "ebba_id": "21029",
+    "event_kind_counts": {
+      "title": 1,
+      "written": 9
+    },
+    "events": [
+      {
+        "display_kind": "written",
+        "interpretive_function": "Assurance that willow will not be worn.",
+        "line_end": 8,
+        "line_ids": [
+          "21029:L7",
+          "21029:L8"
+        ],
+        "line_start": 7,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "Chear up thy heart and do not fear,\nthou shalt not wear the Willow Green.",
+        "source_tei_groups": [
+          "21029:S1"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Promise of release from wearing willow.",
+        "line_end": 16,
+        "line_ids": [
+          "21029:L15",
+          "21029:L16"
+        ],
+        "line_start": 15,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "I now will free thee from the trouble\nOf wearing the Willow Green.",
+        "source_tei_groups": [
+          "21029:S2"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Refusal to let the beloved wear willow.",
+        "line_end": 24,
+        "line_ids": [
+          "21029:L23",
+          "21029:L24"
+        ],
+        "line_start": 23,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "If I might gain five hindred pound\nmy Love shall not wear the Willow Green.",
+        "source_tei_groups": [
+          "21029:S3"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Promise to prevent wearing willow.",
+        "line_end": 32,
+        "line_ids": [
+          "21029:L31",
+          "21029:L32"
+        ],
+        "line_start": 31,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "For I am resolved to prevent thee\nfrom wearing the Willow Green.",
+        "source_tei_groups": [
+          "21029:S4"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Refusal to exchange the beloved for status or wealth.",
+        "line_end": 40,
+        "line_ids": [
+          "21029:L39",
+          "21029:L40"
+        ],
+        "line_start": 39,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "If I might have a Lord or Earl\nmy Love should not wear the Willow Green.",
+        "source_tei_groups": [
+          "21029:S5"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Refusal to make the beloved wear willow.",
+        "line_end": 48,
+        "line_ids": [
+          "21029:L47",
+          "21029:L48"
+        ],
+        "line_start": 47,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "But no man shall cause me with Money\nto make thee wear the Willow Green.",
+        "source_tei_groups": [
+          "21029:S6"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Instruction to cast willow off.",
+        "line_end": 56,
+        "line_ids": [
+          "21029:L55",
+          "21029:L56"
+        ],
+        "line_start": 55,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "True Love in me shalt nere be wanted\ntherefore cast off the Willow Green.",
+        "source_tei_groups": [
+          "21029:S7"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Farewell to wearing willow.",
+        "line_end": 64,
+        "line_ids": [
+          "21029:L63",
+          "21029:L64"
+        ],
+        "line_start": 63,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "Therefore my dearest bid adieu,\nfor ever wearing the Willow green.",
+        "source_tei_groups": [
+          "21029:S8"
+        ]
+      },
+      {
+        "display_kind": "written",
+        "interpretive_function": "Narrated marriage and casting off willow.",
+        "line_end": 72,
+        "line_ids": [
+          "21029:L71",
+          "21029:L72"
+        ],
+        "line_start": 71,
+        "note": "Read with its preceding clause: a final phrase about wearing may be governed by negation or prevention.",
+        "original_text": "Where as they Married was indeed,\nnow he cast off the Willow Green.",
+        "source_tei_groups": [
+          "21029:S9"
+        ]
+      },
+      {
+        "display_kind": "title",
+        "interpretive_function": "The lyric names itself: Willow green turned into White.",
+        "line_end": 80,
+        "line_ids": [
+          "21029:L79",
+          "21029:L80"
+        ],
+        "line_start": 79,
+        "note": "A self-referential song-title recap: included in the V6 body-name count, distinguished here from an enacted willow action.",
+        "original_text": "And there's an end of my new Song.\ncall'd the Willow green turn'd into White,",
+        "source_tei_groups": [
+          "21029:S10"
+        ]
+      }
+    ],
+    "facsimile_url": "https://ebba.english.ucsb.edu/ballad/21029/image",
+    "finding": "The name returns at the end of each of ten eight-line groups. Nine endings promise, prevent or describe the ending of willow-wearing; the tenth recaps the song title. Repetition therefore does not establish repeated sadness.",
+    "primary_corpus_willow_occurrences": 10,
+    "publication_place": "",
+    "qualification": "The printed direction supplies tune names, but the cached catalogue lists the standard tune as unknown. This reading does not identify a surviving melody, claim shared music across the three cases, or infer a melodic emotional effect.",
+    "reviewer": "Assistant source reading, checked against saved original transcription; not independent human annotation.",
+    "short_title": "Willow Green turned into White",
+    "source_url": "https://ebba.english.ucsb.edu/ballad/21029/xml",
+    "standard_tune_status": "unidentified_or_unlinked_entry",
+    "title": "The Willow Green turned / into White; Or, The Young mans Joy and the Maids Delight. / Being the Maids kind and Loving Answer to the distressed Lovers Complaint. / Wherein she plainly shews in every part, / How he is the Man that doth enjoy her heart, / Though first she seem'd disloyal for to prove, / Was only but to try his constant Love; / But now most lovingly unto him she is seen, / & bids him never fear wearing the Willow Green.",
+    "tune_instruction": [
+      "Tune is, My Love sleeps on another mans Pillow. Or, the Willow Green."
+    ],
+    "working_group": "21029"
+  }
+]

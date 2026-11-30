@@ -1,0 +1,20 @@
+{
+  "response_date": "2026-11-22",
+  "participant": "Project author, one reader",
+  "cases_answered": 8,
+  "case_ids": ["H01", "H02", "H03", "H04", "H05", "H06", "H07", "H08"],
+  "response_source": "Direct user response to the in-chat blind reader request; the user supplied all eight answers together.",
+  "elicitation": "The original eight-case packet was already provided. The latest reminder repeated H01-H04; the reader also answered H05-H08 from the existing packet.",
+  "model_answers_shown_before_response": false,
+  "reader_prior_context": "The project author already knew the topic and had seen earlier project-level findings. This was model-blind excerpt reading, not a study with a reader naive to the project's hypotheses.",
+  "task": "Read the displayed original-spelling short excerpt; describe emotion(s), plant function, supporting words and uncertainty. Free responses, including no clear emotion and insufficient context, were allowed.",
+  "sampling": "Eight cases frozen before response: two each for lily, willow, rose and myrtle, from higher/lower model-score strata and distinct records/working groups. Purposive diagnostic sample.",
+  "translation": "English renderings and uncertainty descriptions are assistant translations/summaries; the exact Chinese response for each case is retained separately in human_review_responses.json.",
+  "comparison": "Compare the reader primarily with predictions on the same original-spelling excerpt; show normalized-spelling predictions as a separate diagnostic. Preserve free descriptions rather than forcing them into model labels.",
+  "limits": [
+    "One project participant, eight purposive cases and no adjudicated gold standard.",
+    "No corpus-wide accuracy, precision, recall, calibration or inter-reader agreement is estimated.",
+    "The check concerns the presented excerpts, not full-song readings.",
+    "Uncertainty and alternative readings must remain visible."
+  ]
+}

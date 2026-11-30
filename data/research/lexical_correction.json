@@ -1,0 +1,178 @@
+{
+  "rule": {
+    "surface": "doe",
+    "preceding_token": [
+      "the",
+      "a",
+      "an"
+    ],
+    "output": "doe",
+    "reason": "Noun in the source; do not replace by auxiliary do and remove as a stopword. Verified target examples 31852:L68 and 32068:L68."
+  },
+  "changed_target_windows": [
+    {
+      "plant": "lily",
+      "ebba_id": "31852",
+      "line_id": "31852:L67",
+      "context": "and Sampson so strong,\nAnd Lilly white Larkin\nlaid the Doe all along,",
+      "before": {
+        "five_line": [
+          "great",
+          "hector",
+          "heres",
+          "hurt",
+          "laid",
+          "larkin",
+          "nector",
+          "no",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "one_line": [
+          "larkin",
+          "white"
+        ],
+        "three_line": [
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "unmapped_spelling": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ]
+      },
+      "after": {
+        "five_line": [
+          "doe",
+          "great",
+          "hector",
+          "heres",
+          "hurt",
+          "laid",
+          "larkin",
+          "nector",
+          "no",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "one_line": [
+          "larkin",
+          "white"
+        ],
+        "three_line": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "unmapped_spelling": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ]
+      }
+    },
+    {
+      "plant": "lily",
+      "ebba_id": "32068",
+      "line_id": "32068:L67",
+      "context": "and Sampson so strong,\nAnd Lilly white Larkin,\nlaid the Doe along,",
+      "before": {
+        "five_line": [
+          "heactor",
+          "heres",
+          "laid",
+          "larkin",
+          "nector",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "one_line": [
+          "larkin",
+          "white"
+        ],
+        "three_line": [
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "unmapped_spelling": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ]
+      },
+      "after": {
+        "five_line": [
+          "doe",
+          "heactor",
+          "heres",
+          "laid",
+          "larkin",
+          "nector",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "one_line": [
+          "larkin",
+          "white"
+        ],
+        "three_line": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ],
+        "unmapped_spelling": [
+          "doe",
+          "laid",
+          "larkin",
+          "sampson",
+          "strong",
+          "white"
+        ]
+      }
+    }
+  ],
+  "changed_group_counts": [
+    {
+      "plant": "lily",
+      "word": "doe",
+      "groups": 1,
+      "records": 2,
+      "unique_windows": 2,
+      "target_unique_windows": 155,
+      "background_unique_windows": 79,
+      "logdice": 8.129635280416595,
+      "group_ids": "31852",
+      "previous_groups": 0
+    }
+  ],
+  "published_clouds_and_top_ten_unchanged": true,
+  "background_unique_windows": 444072,
+  "lexical_rows": 5891,
+  "note": "This preserves a noun in the word layer. It does not change botanical inclusion or interpret doe as a plant. The model already preserves every original token."
+}

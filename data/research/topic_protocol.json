@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-24",
+  "research_question": "Which narrative topics accompany each selected plant, and how do local plant roles qualify that association?",
+  "chronology": "This extension was planned after the local-word atlas. All twenty plants and all 52 archive tags are retained; no retrospective preregistration is claimed.",
+  "source": "Cached EBBA catalogue pages, matched by EBBA ID and original metadata hash. 52 controlled keywords are retained verbatim. No emotion or theme model is run.",
+  "scope": "All supplied records are audited for label coverage. Only the 5,810 recovered-verse records enter comparison eligibility, so absence of a detected plant is not inferred from an unavailable lyric.",
+  "missing": "A blank keyword list is missing, not a theme-negative record. Rates exclude missing lists; missing counts and extreme-assignment bounds are retained. A missing particular tag on a nonempty list means unassigned by the archive, not absent from the song.",
+  "primary_unit": "One archive record; a theme is counted at most once per record. Multiple tags are allowed, so theme percentages do not sum to 100.",
+  "baseline": "For each plant, compare labeled plant-bearing records with other labeled recovered-verse records after excluding all members of any working group containing that plant. Other selected plants can remain in the background.",
+  "group_sensitivity": "Within each working group, average the binary tag indicators among the eligible records in that comparison side; then average the group values with equal weight. This avoids both cherry-picking a representative and unioning every tag into a group. Groups remain heuristic.",
+  "restricted_scope": "Repeat record and equal-group comparisons within the provisional England/1601-1700 subset using the same global focal-group exclusion. Small denominators remain visible; this restriction is not full matching or confounding control.",
+  "leave_one_group_out": "Delete one eligible focal group at a time, recompute the focal record rate, and compare with the unchanged background. Report the min/max gap. This is a sensitivity range, not a confidence interval.",
+  "display": "Each plant receives the six most frequent assigned archive topics, ties alphabetically, with 0-100% common axes. All 52 comparisons and their supporting record IDs are preserved. Shared heatmaps use the 12 most frequent tags across all labeled recovered-verse records, selected without plant-specific effect ranking.",
+  "interpretation": "Topic association does not determine the plant role, emotional stance or historical audience belief. The 40 illustrative cases from the prior atlas are linked to their archive tags without replacing their local readings. This is not a whole-corpus census of symbolic roles.",
+  "inference": "Descriptive contrasts only. No independent-song sampling assumption, p-values, causal claims or universal plant-emotion dictionary. Comparisons are not adjusted for collection, period, song length or other overlapping plants.",
+  "verification": "All 5,818 saved pages are checked for record ID, source hash and agreement of link text with visible keyword-list text. Human accuracy is not estimated. No new independent reader check is claimed."
+}

@@ -1,0 +1,11 @@
+{
+  "rationale": "Inherited aligned modernized text contains lexical substitutions and alignment differences. The original transcription is the authority.",
+  "primary_input": "Original TEI-derived verse with all words and punctuation retained; whitespace collapsed for model input and hashing only.",
+  "target_deduplication": "Identical original-spelling context once per plant-record.",
+  "variants": "Original one, three and five-line contexts; target-name masking is a separate diagnostic, never the primary text.",
+  "baseline": "Rebuilt on original verse, same record/part and clipped line count; 0.5-2 times words, up to five closest-length distinct eligible windows; seed 20261122.",
+  "isolation": "A separate frozen-old-unit comparison changes only inputs, retaining old targets and old baseline selections.",
+  "historical_outputs": "Original reports and all earlier scores are retained as dated evidence, not overwritten or silently relabeled.",
+  "lexical_layer": "Collocate tokens come directly from original verse with a disclosed finite map and a context-sensitive exception preserving the noun doe after the/a/an; they never use inherited analysis_line.",
+  "limitations": "Correct input provenance does not calibrate a modern emotion classifier for historical verse. No new independent human labels or prevalence estimates."
+}

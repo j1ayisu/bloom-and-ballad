@@ -1,0 +1,521 @@
+{
+  "status": "passed",
+  "pages": 101,
+  "figures": 53,
+  "checks": [
+    {
+      "check": "Report has 101 pages and retains all 98 previous page keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No replacement glyphs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Twenty alphabetically ordered profiles",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "apple: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "apple: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "apple: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "apple: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "barley: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "barley: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "barley: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "barley: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "carnation: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "carnation: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "carnation: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "carnation: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hemp: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hemp: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hemp: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hemp: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "holly: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "holly: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "holly: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "holly: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ivy: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ivy: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ivy: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ivy: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "laurel: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "laurel: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "laurel: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "laurel: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "lily: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "lily: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "lily: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "lily: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "marigold: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "marigold: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "marigold: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "marigold: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "myrtle: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "myrtle: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "myrtle: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "myrtle: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oak: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oak: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oak: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oak: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oat: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oat: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oat: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "oat: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "primrose: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "primrose: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "primrose: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "primrose: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rose: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rose: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rose: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rose: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rosemary: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rosemary: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rosemary: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "rosemary: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "tobacco: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "tobacco: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "tobacco: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "tobacco: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "vine: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "vine: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "vine: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "vine: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "violet: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "violet: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "violet: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "violet: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wheat: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wheat: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wheat: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wheat: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "willow: three contiguous pages",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "willow: original quotes retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "willow: archive-topic result unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "willow: new association statement rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 20967",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 20036",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 21168",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 20199",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 30974",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 21373",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Diagnostic quotation 20227",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All eight actual reader cases retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Human evidence retains its limits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All three musical witnesses retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Corrected matched contrasts rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Text repair and diagnostic limitations rendered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Five revised numerical figures used",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "53 figures and safe measured body bounds",
+      "passed": true,
+      "detail": 87.31
+    },
+    {
+      "check": "Source documents unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Previous research inputs and reports unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "External source links and internal navigation present",
+      "passed": true,
+      "detail": {
+        "external": 87,
+        "internal": 32
+      }
+    },
+    {
+      "check": "Numerical audit passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Twenty profile texts exported",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "meaning": "Preservation, source provenance, numerical display and measured layout checks; not independent semantic validation."
+}

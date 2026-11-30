@@ -1,0 +1,91 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "All 1,985 botanical source windows match retained original verse",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All written occurrence spans match source characters",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Corpus counts remain separate and unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every published lexical group count independently recomputed from original verse",
+      "passed": true,
+      "detail": 5890
+    },
+    {
+      "check": "Known inherited substitutions are absent from the lexical map",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 5,891 corrected lexical rows reproduce source coverage and logDice",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Lexical repair only adds the documented lily/doe group row",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Twenty word-cloud selections, leading tables and original cases remain unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 1,040 topic contrasts independently recomputed including group weighting",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every current model target, context variant and baseline preserves original words and punctuation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All input cache keys encode the actual text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Current scores cover all inputs and have valid ranges",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 560 primary means independently reproduced with records equally weighted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Secondary model covers all inputs with seven probability scores",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 140 secondary means independently reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Eight actual reader inputs unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Known substitution examples now retain source text",
+      "passed": true,
+      "detail": 48
+    }
+  ],
+  "meaning": "Source, arithmetic, input provenance and preservation checks. Not independent botanical/semantic accuracy or historical representativeness."
+}
