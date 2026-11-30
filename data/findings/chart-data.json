@@ -1,0 +1,230 @@
+{
+  "corpus": {
+    "supplied": 5818,
+    "verse_available": 5810,
+    "plant_records": 926,
+    "text_groups": 587,
+    "plants": 20
+  },
+  "frequency": [
+    {
+      "plant": "rose",
+      "records": 306,
+      "groups": 192
+    },
+    {
+      "plant": "lily",
+      "records": 189,
+      "groups": 100
+    },
+    {
+      "plant": "barley",
+      "records": 73,
+      "groups": 43
+    },
+    {
+      "plant": "oak",
+      "records": 72,
+      "groups": 50
+    },
+    {
+      "plant": "wheat",
+      "records": 72,
+      "groups": 44
+    },
+    {
+      "plant": "willow",
+      "records": 71,
+      "groups": 34
+    },
+    {
+      "plant": "tobacco",
+      "records": 60,
+      "groups": 46
+    },
+    {
+      "plant": "vine",
+      "records": 56,
+      "groups": 35
+    },
+    {
+      "plant": "laurel",
+      "records": 52,
+      "groups": 44
+    },
+    {
+      "plant": "apple",
+      "records": 49,
+      "groups": 29
+    },
+    {
+      "plant": "myrtle",
+      "records": 48,
+      "groups": 26
+    },
+    {
+      "plant": "hemp",
+      "records": 41,
+      "groups": 24
+    },
+    {
+      "plant": "violet",
+      "records": 39,
+      "groups": 25
+    },
+    {
+      "plant": "holly",
+      "records": 33,
+      "groups": 15
+    },
+    {
+      "plant": "oat",
+      "records": 29,
+      "groups": 17
+    },
+    {
+      "plant": "marigold",
+      "records": 22,
+      "groups": 11
+    },
+    {
+      "plant": "carnation",
+      "records": 15,
+      "groups": 5
+    },
+    {
+      "plant": "ivy",
+      "records": 15,
+      "groups": 11
+    },
+    {
+      "plant": "primrose",
+      "records": 15,
+      "groups": 12
+    },
+    {
+      "plant": "rosemary",
+      "records": 11,
+      "groups": 5
+    }
+  ],
+  "rose_word_groups": {
+    "like": 46,
+    "cheeks": 38,
+    "sweet": 34,
+    "lily": 32,
+    "red": 22,
+    "fair": 18,
+    "beauty": 14,
+    "flowers": 13,
+    "crimson": 10,
+    "charming": 9,
+    "eyes": 9,
+    "sweetest": 8,
+    "bloom": 8,
+    "white": 8,
+    "bright": 8,
+    "green": 8,
+    "not": 8,
+    "dew": 7,
+    "june": 7,
+    "smell": 7,
+    "blooming": 7,
+    "blushing": 7,
+    "water": 7,
+    "lips": 7
+  },
+  "topic_comparison": [
+    {
+      "plant": "myrtle",
+      "topic": "love",
+      "plant_count": 45,
+      "plant_denominator": 48,
+      "background_count": 1852,
+      "background_denominator": 5704,
+      "plant_percent": 93.75,
+      "background_percent": 32.46844319775596
+    },
+    {
+      "plant": "willow",
+      "topic": "love",
+      "plant_count": 54,
+      "plant_denominator": 71,
+      "background_count": 1844,
+      "background_denominator": 5682,
+      "plant_percent": 76.05633802816901,
+      "background_percent": 32.45336149243224
+    },
+    {
+      "plant": "rose",
+      "topic": "love",
+      "plant_count": 150,
+      "plant_denominator": 304,
+      "background_count": 1745,
+      "background_denominator": 5441,
+      "plant_percent": 49.34210526315789,
+      "background_percent": 32.07131042087851
+    },
+    {
+      "plant": "barley",
+      "topic": "alcohol",
+      "plant_count": 28,
+      "plant_denominator": 73,
+      "background_count": 288,
+      "background_denominator": 5678,
+      "plant_percent": 38.35616438356164,
+      "background_percent": 5.072208524128214
+    },
+    {
+      "plant": "tobacco",
+      "topic": "alcohol",
+      "plant_count": 21,
+      "plant_denominator": 59,
+      "background_count": 296,
+      "background_denominator": 5694,
+      "plant_percent": 35.59322033898305,
+      "background_percent": 5.198454513523006
+    },
+    {
+      "plant": "laurel",
+      "topic": "military / war",
+      "plant_count": 23,
+      "plant_denominator": 50,
+      "background_count": 619,
+      "background_denominator": 5702,
+      "plant_percent": 46.0,
+      "background_percent": 10.855840056120659
+    }
+  ],
+  "carnation": {
+    "plant": "carnation",
+    "topic": "death",
+    "plant_records": 7,
+    "plant_labeled_records": 15,
+    "background_records": 1075,
+    "background_labeled_records": 5736,
+    "difference_pp": 27.925383542538352,
+    "equal_group_plant_rate": 0.2,
+    "equal_group_background_rate": 0.17347127931051085,
+    "equal_group_difference_pp": 2.6528720689489167,
+    "strict_plant_records": 2,
+    "strict_plant_denominator": 6,
+    "strict_difference_pp": 15.421747967479673,
+    "leave_one_plant_group_out_difference_min_pp": -18.741283124128312,
+    "leave_one_plant_group_out_difference_max_pp": 44.89508051223532,
+    "positive_record_ids": [
+      "20036",
+      "21666",
+      "30050",
+      "31341",
+      "31755",
+      "31756",
+      "33720"
+    ],
+    "positive_group_ids": [
+      "20036"
+    ],
+    "source": "Existing integrated_plant_profiles.json, recomputed against catalogue_topics.json and corrected plant membership",
+    "status": "Descriptive whole-record archive-topic association, not emotion or independently coded social norm."
+  }
+}

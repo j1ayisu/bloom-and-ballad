@@ -1,0 +1,1262 @@
+[
+  {
+    "plant": "rose",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 13.449151450502791,
+    "group_mean_1line_x100": 6.141543421394757,
+    "group_mean_5line_x100": 14.344591887847221,
+    "context_min_x100": 6.141543421394757,
+    "context_max_x100": 14.344591887847221
+  },
+  {
+    "plant": "rose",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 3.176251369538014,
+    "group_mean_1line_x100": 1.624102126769931,
+    "group_mean_5line_x100": 5.944371486613913,
+    "context_min_x100": 1.624102126769931,
+    "context_max_x100": 5.944371486613913
+  },
+  {
+    "plant": "rose",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.49634985116454716,
+    "group_mean_1line_x100": 0.311157549385597,
+    "group_mean_5line_x100": 0.9380247301485838,
+    "context_min_x100": 0.311157549385597,
+    "context_max_x100": 0.9380247301485838
+  },
+  {
+    "plant": "rose",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 4.380768105564573,
+    "group_mean_1line_x100": 0.9499554882113549,
+    "group_mean_5line_x100": 5.463247020501896,
+    "context_min_x100": 0.9499554882113549,
+    "context_max_x100": 5.463247020501896
+  },
+  {
+    "plant": "rose",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 1.149732439909136,
+    "group_mean_1line_x100": 0.5592039871313584,
+    "group_mean_5line_x100": 3.6360304268837935,
+    "context_min_x100": 0.5592039871313584,
+    "context_max_x100": 3.6360304268837935
+  },
+  {
+    "plant": "rose",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.13664797304631132,
+    "group_mean_1line_x100": 0.1749077815532558,
+    "group_mean_5line_x100": 0.15716759007260103,
+    "context_min_x100": 0.13664797304631132,
+    "context_max_x100": 0.1749077815532558
+  },
+  {
+    "plant": "rose",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.25255937256944444,
+    "group_mean_1line_x100": 0.25004667797619046,
+    "group_mean_5line_x100": 0.2717605516662158,
+    "context_min_x100": 0.25004667797619046,
+    "context_max_x100": 0.2717605516662158
+  },
+  {
+    "plant": "lily",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 6.421109441785716,
+    "group_mean_1line_x100": 1.7084774910714287,
+    "group_mean_5line_x100": 6.216864512499998,
+    "context_min_x100": 1.7084774910714287,
+    "context_max_x100": 6.421109441785716
+  },
+  {
+    "plant": "lily",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 2.22167562047619,
+    "group_mean_1line_x100": 0.32361147988095246,
+    "group_mean_5line_x100": 8.754276120238092,
+    "context_min_x100": 0.32361147988095246,
+    "context_max_x100": 8.754276120238092
+  },
+  {
+    "plant": "lily",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.4747139173809523,
+    "group_mean_1line_x100": 0.24986904761904755,
+    "group_mean_5line_x100": 0.47141006880952385,
+    "context_min_x100": 0.24986904761904755,
+    "context_max_x100": 0.4747139173809523
+  },
+  {
+    "plant": "lily",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 3.416032357738096,
+    "group_mean_1line_x100": 0.4034380648809523,
+    "group_mean_5line_x100": 4.761546434999999,
+    "context_min_x100": 0.4034380648809523,
+    "context_max_x100": 4.761546434999999
+  },
+  {
+    "plant": "lily",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 4.858373835357144,
+    "group_mean_1line_x100": 4.0610604851190475,
+    "group_mean_5line_x100": 5.934582940476187,
+    "context_min_x100": 4.0610604851190475,
+    "context_max_x100": 5.934582940476187
+  },
+  {
+    "plant": "lily",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.7007591451190478,
+    "group_mean_1line_x100": 0.17352251523809517,
+    "group_mean_5line_x100": 0.8273350144047614,
+    "context_min_x100": 0.17352251523809517,
+    "context_max_x100": 0.8273350144047614
+  },
+  {
+    "plant": "lily",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.2563595745238094,
+    "group_mean_1line_x100": 0.29193042345238096,
+    "group_mean_5line_x100": 0.36156537321428556,
+    "context_min_x100": 0.2563595745238094,
+    "context_max_x100": 0.36156537321428556
+  },
+  {
+    "plant": "barley",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 2.6107084899693325,
+    "group_mean_1line_x100": 1.0361579410724935,
+    "group_mean_5line_x100": 4.791106997891643,
+    "context_min_x100": 1.0361579410724935,
+    "context_max_x100": 4.791106997891643
+  },
+  {
+    "plant": "barley",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.18554005207002294,
+    "group_mean_1line_x100": 0.5462416981642387,
+    "group_mean_5line_x100": 1.486216810034926,
+    "context_min_x100": 0.18554005207002294,
+    "context_max_x100": 1.486216810034926
+  },
+  {
+    "plant": "barley",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.2311435142473805,
+    "group_mean_1line_x100": 0.7451288528196615,
+    "group_mean_5line_x100": 0.3552036669861148,
+    "context_min_x100": 0.2311435142473805,
+    "context_max_x100": 0.7451288528196615
+  },
+  {
+    "plant": "barley",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 1.3097833457705088,
+    "group_mean_1line_x100": 0.6956557223783968,
+    "group_mean_5line_x100": 0.8534321135744101,
+    "context_min_x100": 0.6956557223783968,
+    "context_max_x100": 1.3097833457705088
+  },
+  {
+    "plant": "barley",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 1.0064815247465708,
+    "group_mean_1line_x100": 1.378801260989011,
+    "group_mean_5line_x100": 0.8476596387469122,
+    "context_min_x100": 0.8476596387469122,
+    "context_max_x100": 1.378801260989011
+  },
+  {
+    "plant": "barley",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.16167907434619647,
+    "group_mean_1line_x100": 0.14918136344663088,
+    "group_mean_5line_x100": 0.12181068289462477,
+    "context_min_x100": 0.12181068289462477,
+    "context_max_x100": 0.16167907434619647
+  },
+  {
+    "plant": "barley",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.3318452199079989,
+    "group_mean_1line_x100": 0.27788681802112614,
+    "group_mean_5line_x100": 0.21870790282392027,
+    "context_min_x100": 0.21870790282392027,
+    "context_max_x100": 0.3318452199079989
+  },
+  {
+    "plant": "oak",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 2.490594508333333,
+    "group_mean_1line_x100": 1.0431153933333335,
+    "group_mean_5line_x100": 6.665104921666668,
+    "context_min_x100": 1.0431153933333335,
+    "context_max_x100": 6.665104921666668
+  },
+  {
+    "plant": "oak",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.43346817555555545,
+    "group_mean_1line_x100": 0.13552156722222225,
+    "group_mean_5line_x100": 1.8809427150000007,
+    "context_min_x100": 0.13552156722222225,
+    "context_max_x100": 1.8809427150000007
+  },
+  {
+    "plant": "oak",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.3660113794444444,
+    "group_mean_1line_x100": 0.14932919111111115,
+    "group_mean_5line_x100": 0.3547802844444444,
+    "context_min_x100": 0.14932919111111115,
+    "context_max_x100": 0.3660113794444444
+  },
+  {
+    "plant": "oak",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 3.14268600388889,
+    "group_mean_1line_x100": 0.5201820188888889,
+    "group_mean_5line_x100": 5.747476921111112,
+    "context_min_x100": 0.5201820188888889,
+    "context_max_x100": 5.747476921111112
+  },
+  {
+    "plant": "oak",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 1.5627901361111114,
+    "group_mean_1line_x100": 0.3432521194444444,
+    "group_mean_5line_x100": 2.0651921238888895,
+    "context_min_x100": 0.3432521194444444,
+    "context_max_x100": 2.0651921238888895
+  },
+  {
+    "plant": "oak",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.9025741144444445,
+    "group_mean_1line_x100": 0.17603246666666666,
+    "group_mean_5line_x100": 0.5448161533333336,
+    "context_min_x100": 0.17603246666666666,
+    "context_max_x100": 0.9025741144444445
+  },
+  {
+    "plant": "oak",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.25768696166666655,
+    "group_mean_1line_x100": 0.5504230905555557,
+    "group_mean_5line_x100": 0.2817652405555556,
+    "context_min_x100": 0.25768696166666655,
+    "context_max_x100": 0.5504230905555557
+  },
+  {
+    "plant": "wheat",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 6.789003513257576,
+    "group_mean_1line_x100": 2.845050971590909,
+    "group_mean_5line_x100": 6.360605757575759,
+    "context_min_x100": 2.845050971590909,
+    "context_max_x100": 6.789003513257576
+  },
+  {
+    "plant": "wheat",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 1.6914572291666665,
+    "group_mean_1line_x100": 0.1572233106060606,
+    "group_mean_5line_x100": 2.8774448068181813,
+    "context_min_x100": 0.1572233106060606,
+    "context_max_x100": 2.8774448068181813
+  },
+  {
+    "plant": "wheat",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.22872453598484846,
+    "group_mean_1line_x100": 0.16092285227272726,
+    "group_mean_5line_x100": 0.25895619507575757,
+    "context_min_x100": 0.16092285227272726,
+    "context_max_x100": 0.25895619507575757
+  },
+  {
+    "plant": "wheat",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 0.5734100700757575,
+    "group_mean_1line_x100": 0.17665808333333333,
+    "group_mean_5line_x100": 1.0177682405303028,
+    "context_min_x100": 0.17665808333333333,
+    "context_max_x100": 1.0177682405303028
+  },
+  {
+    "plant": "wheat",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 2.7118538787878785,
+    "group_mean_1line_x100": 0.2891151117424241,
+    "group_mean_5line_x100": 1.319433708333333,
+    "context_min_x100": 0.2891151117424241,
+    "context_max_x100": 2.7118538787878785
+  },
+  {
+    "plant": "wheat",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 3.7863932253787875,
+    "group_mean_1line_x100": 0.1338347462121212,
+    "group_mean_5line_x100": 3.567206446969698,
+    "context_min_x100": 0.1338347462121212,
+    "context_max_x100": 3.7863932253787875
+  },
+  {
+    "plant": "wheat",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.24076212121212115,
+    "group_mean_1line_x100": 0.29008989393939394,
+    "group_mean_5line_x100": 0.353253212121212,
+    "context_min_x100": 0.24076212121212115,
+    "context_max_x100": 0.353253212121212
+  },
+  {
+    "plant": "willow",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 1.1331510977596608,
+    "group_mean_1line_x100": 3.2516334236555364,
+    "group_mean_5line_x100": 2.7725615415756493,
+    "context_min_x100": 1.1331510977596608,
+    "context_max_x100": 3.2516334236555364
+  },
+  {
+    "plant": "willow",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 5.516687947690747,
+    "group_mean_1line_x100": 1.0746521929448174,
+    "group_mean_5line_x100": 4.2373700700057215,
+    "context_min_x100": 1.0746521929448174,
+    "context_max_x100": 5.516687947690747
+  },
+  {
+    "plant": "willow",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.7538412777994487,
+    "group_mean_1line_x100": 0.7578779257099392,
+    "group_mean_5line_x100": 0.7038793296276069,
+    "context_min_x100": 0.7038793296276069,
+    "context_max_x100": 0.7578779257099392
+  },
+  {
+    "plant": "willow",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 3.3073925198288863,
+    "group_mean_1line_x100": 0.2913419884992458,
+    "group_mean_5line_x100": 3.3329788496905404,
+    "context_min_x100": 0.2913419884992458,
+    "context_max_x100": 3.3329788496905404
+  },
+  {
+    "plant": "willow",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 5.844666242211472,
+    "group_mean_1line_x100": 0.46145548866827907,
+    "group_mean_5line_x100": 5.09004621434051,
+    "context_min_x100": 0.46145548866827907,
+    "context_max_x100": 5.844666242211472
+  },
+  {
+    "plant": "willow",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.22111980355749733,
+    "group_mean_1line_x100": 0.1883817612081968,
+    "group_mean_5line_x100": 0.21013905389556356,
+    "context_min_x100": 0.1883817612081968,
+    "context_max_x100": 0.22111980355749733
+  },
+  {
+    "plant": "willow",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.6136917441618557,
+    "group_mean_1line_x100": 0.34413465296848184,
+    "group_mean_5line_x100": 0.5288741642221876,
+    "context_min_x100": 0.34413465296848184,
+    "context_max_x100": 0.6136917441618557
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 1.4148729102728048,
+    "group_mean_1line_x100": 1.639906531329923,
+    "group_mean_5line_x100": 4.030753451619778,
+    "context_min_x100": 1.4148729102728048,
+    "context_max_x100": 4.030753451619778
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.2309294362745098,
+    "group_mean_1line_x100": 0.13449769394714403,
+    "group_mean_5line_x100": 0.1835692497868713,
+    "context_min_x100": 0.13449769394714403,
+    "context_max_x100": 0.2309294362745098
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.777772478687127,
+    "group_mean_1line_x100": 0.13076805626598464,
+    "group_mean_5line_x100": 0.332768574168798,
+    "context_min_x100": 0.13076805626598464,
+    "context_max_x100": 0.777772478687127
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 1.8318373604006823,
+    "group_mean_1line_x100": 0.32121199062233596,
+    "group_mean_5line_x100": 1.9722744405370851,
+    "context_min_x100": 0.32121199062233596,
+    "context_max_x100": 1.9722744405370851
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.8635759089940324,
+    "group_mean_1line_x100": 0.257932324168798,
+    "group_mean_5line_x100": 1.5091118691389604,
+    "context_min_x100": 0.257932324168798,
+    "context_max_x100": 1.5091118691389604
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.14749014279624895,
+    "group_mean_1line_x100": 0.14616182225063937,
+    "group_mean_5line_x100": 1.4528502472293265,
+    "context_min_x100": 0.14616182225063937,
+    "context_max_x100": 1.4528502472293265
+  },
+  {
+    "plant": "tobacco",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.2677550202472293,
+    "group_mean_1line_x100": 0.26926222293265134,
+    "group_mean_5line_x100": 0.35064206521739133,
+    "context_min_x100": 0.2677550202472293,
+    "context_max_x100": 0.35064206521739133
+  },
+  {
+    "plant": "vine",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 8.68347249047619,
+    "group_mean_1line_x100": 1.2016671904761906,
+    "group_mean_5line_x100": 11.024337876190476,
+    "context_min_x100": 1.2016671904761906,
+    "context_max_x100": 11.024337876190476
+  },
+  {
+    "plant": "vine",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 4.707119542857143,
+    "group_mean_1line_x100": 2.976896357142856,
+    "group_mean_5line_x100": 3.254131038095239,
+    "context_min_x100": 2.976896357142856,
+    "context_max_x100": 4.707119542857143
+  },
+  {
+    "plant": "vine",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.8066196238095245,
+    "group_mean_1line_x100": 0.5350974047619047,
+    "group_mean_5line_x100": 0.512158219047619,
+    "context_min_x100": 0.512158219047619,
+    "context_max_x100": 0.8066196238095245
+  },
+  {
+    "plant": "vine",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 5.104365352380952,
+    "group_mean_1line_x100": 2.0692425809523805,
+    "group_mean_5line_x100": 6.649834800000002,
+    "context_min_x100": 2.0692425809523805,
+    "context_max_x100": 6.649834800000002
+  },
+  {
+    "plant": "vine",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 1.0220270571428574,
+    "group_mean_1line_x100": 0.46088109523809534,
+    "group_mean_5line_x100": 3.4083805000000003,
+    "context_min_x100": 0.46088109523809534,
+    "context_max_x100": 3.4083805000000003
+  },
+  {
+    "plant": "vine",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.11803617619047624,
+    "group_mean_1line_x100": 0.14226371428571427,
+    "group_mean_5line_x100": 0.10904986190476193,
+    "context_min_x100": 0.10904986190476193,
+    "context_max_x100": 0.14226371428571427
+  },
+  {
+    "plant": "vine",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.29847657619047624,
+    "group_mean_1line_x100": 0.25746531904761893,
+    "group_mean_5line_x100": 0.3095851285714285,
+    "context_min_x100": 0.25746531904761893,
+    "context_max_x100": 0.3095851285714285
+  },
+  {
+    "plant": "laurel",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 8.002411136363635,
+    "group_mean_1line_x100": 1.5019451704545457,
+    "group_mean_5line_x100": 8.666888409090909,
+    "context_min_x100": 1.5019451704545457,
+    "context_max_x100": 8.666888409090909
+  },
+  {
+    "plant": "laurel",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 1.8096518181818182,
+    "group_mean_1line_x100": 0.15437767045454542,
+    "group_mean_5line_x100": 0.860271477272727,
+    "context_min_x100": 0.15437767045454542,
+    "context_max_x100": 1.8096518181818182
+  },
+  {
+    "plant": "laurel",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 1.868835397727273,
+    "group_mean_1line_x100": 0.4101583522727272,
+    "group_mean_5line_x100": 0.9704654545454546,
+    "context_min_x100": 0.4101583522727272,
+    "context_max_x100": 1.868835397727273
+  },
+  {
+    "plant": "laurel",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 4.513812897727272,
+    "group_mean_1line_x100": 1.2082419318181818,
+    "group_mean_5line_x100": 5.5247273295454535,
+    "context_min_x100": 1.2082419318181818,
+    "context_max_x100": 5.5247273295454535
+  },
+  {
+    "plant": "laurel",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 2.58806681818182,
+    "group_mean_1line_x100": 0.2776704545454544,
+    "group_mean_5line_x100": 0.7875307954545453,
+    "context_min_x100": 0.2776704545454544,
+    "context_max_x100": 2.58806681818182
+  },
+  {
+    "plant": "laurel",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.2168010227272727,
+    "group_mean_1line_x100": 0.14232107954545456,
+    "group_mean_5line_x100": 0.21930568181818183,
+    "context_min_x100": 0.14232107954545456,
+    "context_max_x100": 0.21930568181818183
+  },
+  {
+    "plant": "laurel",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.22057051136363634,
+    "group_mean_1line_x100": 0.25354011363636364,
+    "group_mean_5line_x100": 0.20155846590909085,
+    "context_min_x100": 0.20155846590909085,
+    "context_max_x100": 0.25354011363636364
+  },
+  {
+    "plant": "apple",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 1.5906366293103449,
+    "group_mean_1line_x100": 3.1280410024630543,
+    "group_mean_5line_x100": 1.4393205615763551,
+    "context_min_x100": 1.4393205615763551,
+    "context_max_x100": 3.1280410024630543
+  },
+  {
+    "plant": "apple",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 1.1529779388341546,
+    "group_mean_1line_x100": 0.197103289408867,
+    "group_mean_5line_x100": 1.4515259991789817,
+    "context_min_x100": 0.197103289408867,
+    "context_max_x100": 1.4515259991789817
+  },
+  {
+    "plant": "apple",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.23815089819376034,
+    "group_mean_1line_x100": 0.17766662356321838,
+    "group_mean_5line_x100": 0.323530461001642,
+    "context_min_x100": 0.17766662356321838,
+    "context_max_x100": 0.323530461001642
+  },
+  {
+    "plant": "apple",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 2.5978005841543514,
+    "group_mean_1line_x100": 0.7506526256157635,
+    "group_mean_5line_x100": 3.766843408456486,
+    "context_min_x100": 0.7506526256157635,
+    "context_max_x100": 3.766843408456486
+  },
+  {
+    "plant": "apple",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 1.1948966416256157,
+    "group_mean_1line_x100": 0.29212001231527096,
+    "group_mean_5line_x100": 5.244785224137931,
+    "context_min_x100": 0.29212001231527096,
+    "context_max_x100": 5.244785224137931
+  },
+  {
+    "plant": "apple",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.1371732721674877,
+    "group_mean_1line_x100": 0.1490794614121511,
+    "group_mean_5line_x100": 0.4128649199507388,
+    "context_min_x100": 0.1371732721674877,
+    "context_max_x100": 0.4128649199507388
+  },
+  {
+    "plant": "apple",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.23528632840722494,
+    "group_mean_1line_x100": 0.32775789655172416,
+    "group_mean_5line_x100": 0.26042073727422005,
+    "context_min_x100": 0.23528632840722494,
+    "context_max_x100": 0.32775789655172416
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 3.674175589743589,
+    "group_mean_1line_x100": 1.1381950320512824,
+    "group_mean_5line_x100": 8.381225576923077,
+    "context_min_x100": 1.1381950320512824,
+    "context_max_x100": 8.381225576923077
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 8.851133692307693,
+    "group_mean_1line_x100": 0.2777316666666667,
+    "group_mean_5line_x100": 5.157633352564102,
+    "context_min_x100": 0.2777316666666667,
+    "context_max_x100": 8.851133692307693
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 1.6107731858974357,
+    "group_mean_1line_x100": 0.12460629487179486,
+    "group_mean_5line_x100": 1.0417274230769231,
+    "context_min_x100": 0.12460629487179486,
+    "context_max_x100": 1.6107731858974357
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 1.766012615384616,
+    "group_mean_1line_x100": 0.6985134358974359,
+    "group_mean_5line_x100": 5.804339205128207,
+    "context_min_x100": 0.6985134358974359,
+    "context_max_x100": 5.804339205128207
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 5.782994653846153,
+    "group_mean_1line_x100": 0.2635512820512821,
+    "group_mean_5line_x100": 6.031952807692306,
+    "context_min_x100": 0.2635512820512821,
+    "context_max_x100": 6.031952807692306
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.21601682692307697,
+    "group_mean_1line_x100": 0.17060594871794874,
+    "group_mean_5line_x100": 0.22982267307692303,
+    "context_min_x100": 0.17060594871794874,
+    "context_max_x100": 0.22982267307692303
+  },
+  {
+    "plant": "myrtle",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.2805716538461539,
+    "group_mean_1line_x100": 0.24111495512820513,
+    "group_mean_5line_x100": 0.2377142756410257,
+    "context_min_x100": 0.2377142756410257,
+    "context_max_x100": 0.2805716538461539
+  },
+  {
+    "plant": "hemp",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 4.529345379751462,
+    "group_mean_1line_x100": 0.4499722110745614,
+    "group_mean_5line_x100": 4.673360555007307,
+    "context_min_x100": 0.4499722110745614,
+    "context_max_x100": 4.673360555007307
+  },
+  {
+    "plant": "hemp",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.15811999780701752,
+    "group_mean_1line_x100": 0.12085699378654971,
+    "group_mean_5line_x100": 0.14969057145467835,
+    "context_min_x100": 0.12085699378654971,
+    "context_max_x100": 0.15811999780701752
+  },
+  {
+    "plant": "hemp",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.2839329846491228,
+    "group_mean_1line_x100": 0.12956486038011694,
+    "group_mean_5line_x100": 0.2904364616228071,
+    "context_min_x100": 0.12956486038011694,
+    "context_max_x100": 0.2904364616228071
+  },
+  {
+    "plant": "hemp",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 0.2578258192616959,
+    "group_mean_1line_x100": 0.16804067891081875,
+    "group_mean_5line_x100": 0.27206697350146203,
+    "context_min_x100": 0.16804067891081875,
+    "context_max_x100": 0.27206697350146203
+  },
+  {
+    "plant": "hemp",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 8.115793315972224,
+    "group_mean_1line_x100": 4.025733461074562,
+    "group_mean_5line_x100": 7.560261667763159,
+    "context_min_x100": 4.025733461074562,
+    "context_max_x100": 8.115793315972224
+  },
+  {
+    "plant": "hemp",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.3497498501461988,
+    "group_mean_1line_x100": 0.2849391048976607,
+    "group_mean_5line_x100": 1.5746659733187136,
+    "context_min_x100": 0.2849391048976607,
+    "context_max_x100": 1.5746659733187136
+  },
+  {
+    "plant": "hemp",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 1.185036538011696,
+    "group_mean_1line_x100": 1.4521320924707604,
+    "group_mean_5line_x100": 0.9664713280336258,
+    "context_min_x100": 0.9664713280336258,
+    "context_max_x100": 1.4521320924707604
+  },
+  {
+    "plant": "violet",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 2.235609693333333,
+    "group_mean_1line_x100": 3.305842133333334,
+    "group_mean_5line_x100": 2.4856546266666664,
+    "context_min_x100": 2.235609693333333,
+    "context_max_x100": 3.305842133333334
+  },
+  {
+    "plant": "violet",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 7.3167364,
+    "group_mean_1line_x100": 4.462738733333333,
+    "group_mean_5line_x100": 7.361848093333334,
+    "context_min_x100": 4.462738733333333,
+    "context_max_x100": 7.361848093333334
+  },
+  {
+    "plant": "violet",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.4823511333333333,
+    "group_mean_1line_x100": 0.4536589333333334,
+    "group_mean_5line_x100": 1.250643573333333,
+    "context_min_x100": 0.4536589333333334,
+    "context_max_x100": 1.250643573333333
+  },
+  {
+    "plant": "violet",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 4.725291226666666,
+    "group_mean_1line_x100": 1.3562088666666667,
+    "group_mean_5line_x100": 3.5084189733333333,
+    "context_min_x100": 1.3562088666666667,
+    "context_max_x100": 4.725291226666666
+  },
+  {
+    "plant": "violet",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.9794566133333333,
+    "group_mean_1line_x100": 0.2723648666666667,
+    "group_mean_5line_x100": 13.998890706666664,
+    "context_min_x100": 0.2723648666666667,
+    "context_max_x100": 13.998890706666664
+  },
+  {
+    "plant": "violet",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.15348262666666668,
+    "group_mean_1line_x100": 0.15919860000000002,
+    "group_mean_5line_x100": 0.15214861333333335,
+    "context_min_x100": 0.15214861333333335,
+    "context_max_x100": 0.15919860000000002
+  },
+  {
+    "plant": "violet",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 1.0092803333333333,
+    "group_mean_1line_x100": 0.23332266666666665,
+    "group_mean_5line_x100": 0.38547173333333334,
+    "context_min_x100": 0.23332266666666665,
+    "context_max_x100": 1.0092803333333333
+  },
+  {
+    "plant": "holly",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 5.566100500000001,
+    "group_mean_1line_x100": 2.1105604166666665,
+    "group_mean_5line_x100": 1.904798083333333,
+    "context_min_x100": 1.904798083333333,
+    "context_max_x100": 5.566100500000001
+  },
+  {
+    "plant": "holly",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.36596125000000007,
+    "group_mean_1line_x100": 0.18970508333333333,
+    "group_mean_5line_x100": 0.28117574999999995,
+    "context_min_x100": 0.18970508333333333,
+    "context_max_x100": 0.36596125000000007
+  },
+  {
+    "plant": "holly",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.5735107500000001,
+    "group_mean_1line_x100": 0.33881300000000003,
+    "group_mean_5line_x100": 0.42309158333333335,
+    "context_min_x100": 0.33881300000000003,
+    "context_max_x100": 0.5735107500000001
+  },
+  {
+    "plant": "holly",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 2.333317916666667,
+    "group_mean_1line_x100": 0.5750085833333333,
+    "group_mean_5line_x100": 4.095399416666667,
+    "context_min_x100": 0.5750085833333333,
+    "context_max_x100": 4.095399416666667
+  },
+  {
+    "plant": "holly",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 4.12444475,
+    "group_mean_1line_x100": 0.4017433333333333,
+    "group_mean_5line_x100": 9.860017833333336,
+    "context_min_x100": 0.4017433333333333,
+    "context_max_x100": 9.860017833333336
+  },
+  {
+    "plant": "holly",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.153305,
+    "group_mean_1line_x100": 0.34030033333333337,
+    "group_mean_5line_x100": 0.26853491666666673,
+    "context_min_x100": 0.153305,
+    "context_max_x100": 0.34030033333333337
+  },
+  {
+    "plant": "holly",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.3089978333333333,
+    "group_mean_1line_x100": 0.5916742500000002,
+    "group_mean_5line_x100": 0.42609474999999997,
+    "context_min_x100": 0.3089978333333333,
+    "context_max_x100": 0.5916742500000002
+  },
+  {
+    "plant": "oat",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 1.6000184215686275,
+    "group_mean_1line_x100": 0.3905139411764706,
+    "group_mean_5line_x100": 0.8315034607843138,
+    "context_min_x100": 0.3905139411764706,
+    "context_max_x100": 1.6000184215686275
+  },
+  {
+    "plant": "oat",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.20650021568627447,
+    "group_mean_1line_x100": 0.21858354901960786,
+    "group_mean_5line_x100": 0.19079516666666668,
+    "context_min_x100": 0.19079516666666668,
+    "context_max_x100": 0.21858354901960786
+  },
+  {
+    "plant": "oat",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.24396897058823527,
+    "group_mean_1line_x100": 0.2584704411764706,
+    "group_mean_5line_x100": 0.23379554901960783,
+    "context_min_x100": 0.23379554901960783,
+    "context_max_x100": 0.2584704411764706
+  },
+  {
+    "plant": "oat",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 0.5701667352941177,
+    "group_mean_1line_x100": 0.9502645098039214,
+    "group_mean_5line_x100": 0.3608157549019607,
+    "context_min_x100": 0.3608157549019607,
+    "context_max_x100": 0.9502645098039214
+  },
+  {
+    "plant": "oat",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 3.8927034509803913,
+    "group_mean_1line_x100": 0.2438523137254902,
+    "group_mean_5line_x100": 5.455818784313727,
+    "context_min_x100": 0.2438523137254902,
+    "context_max_x100": 5.455818784313727
+  },
+  {
+    "plant": "oat",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.14807661764705882,
+    "group_mean_1line_x100": 0.15150472549019608,
+    "group_mean_5line_x100": 0.13074244117647058,
+    "context_min_x100": 0.13074244117647058,
+    "context_max_x100": 0.15150472549019608
+  },
+  {
+    "plant": "oat",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.3630597254901961,
+    "group_mean_1line_x100": 0.31999897058823534,
+    "group_mean_5line_x100": 0.6678894705882353,
+    "context_min_x100": 0.31999897058823534,
+    "context_max_x100": 0.6678894705882353
+  },
+  {
+    "plant": "marigold",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 10.892944517906336,
+    "group_mean_1line_x100": 0.597009885871704,
+    "group_mean_5line_x100": 12.81810069657615,
+    "context_min_x100": 0.597009885871704,
+    "context_max_x100": 12.81810069657615
+  },
+  {
+    "plant": "marigold",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 4.467930935655254,
+    "group_mean_1line_x100": 0.22133812180244,
+    "group_mean_5line_x100": 5.751473105076743,
+    "context_min_x100": 0.22133812180244,
+    "context_max_x100": 5.751473105076743
+  },
+  {
+    "plant": "marigold",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.5244188124754033,
+    "group_mean_1line_x100": 0.14662799390003936,
+    "group_mean_5line_x100": 0.4244801721763085,
+    "context_min_x100": 0.14662799390003936,
+    "context_max_x100": 0.5244188124754033
+  },
+  {
+    "plant": "marigold",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 13.460039480519479,
+    "group_mean_1line_x100": 0.4974344155844156,
+    "group_mean_5line_x100": 12.832606613537978,
+    "context_min_x100": 0.4974344155844156,
+    "context_max_x100": 13.460039480519479
+  },
+  {
+    "plant": "marigold",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.9594940249901613,
+    "group_mean_1line_x100": 0.21866347009051557,
+    "group_mean_5line_x100": 0.8764628049980324,
+    "context_min_x100": 0.21866347009051557,
+    "context_max_x100": 0.9594940249901613
+  },
+  {
+    "plant": "marigold",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.10347356650924833,
+    "group_mean_1line_x100": 0.18330909287682012,
+    "group_mean_5line_x100": 0.09330448543880362,
+    "context_min_x100": 0.09330448543880362,
+    "context_max_x100": 0.18330909287682012
+  },
+  {
+    "plant": "marigold",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.19528739079102714,
+    "group_mean_1line_x100": 0.2433121999212908,
+    "group_mean_5line_x100": 0.1574009238488784,
+    "context_min_x100": 0.1574009238488784,
+    "context_max_x100": 0.2433121999212908
+  },
+  {
+    "plant": "carnation",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 0.6160123571428572,
+    "group_mean_1line_x100": 7.001478142857143,
+    "group_mean_5line_x100": 15.546348285714284,
+    "context_min_x100": 0.6160123571428572,
+    "context_max_x100": 15.546348285714284
+  },
+  {
+    "plant": "carnation",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 0.1221015,
+    "group_mean_1line_x100": 0.15872571428571428,
+    "group_mean_5line_x100": 5.2634129285714275,
+    "context_min_x100": 0.1221015,
+    "context_max_x100": 5.2634129285714275
+  },
+  {
+    "plant": "carnation",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.15420435714285716,
+    "group_mean_1line_x100": 0.4935771428571429,
+    "group_mean_5line_x100": 0.1663015,
+    "context_min_x100": 0.15420435714285716,
+    "context_max_x100": 0.4935771428571429
+  },
+  {
+    "plant": "carnation",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 0.26310542857142855,
+    "group_mean_1line_x100": 0.5941841428571429,
+    "group_mean_5line_x100": 0.7953846428571429,
+    "context_min_x100": 0.26310542857142855,
+    "context_max_x100": 0.7953846428571429
+  },
+  {
+    "plant": "carnation",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.28604499999999994,
+    "group_mean_1line_x100": 0.166265,
+    "group_mean_5line_x100": 0.20547714285714283,
+    "context_min_x100": 0.166265,
+    "context_max_x100": 0.28604499999999994
+  },
+  {
+    "plant": "carnation",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.14553871428571427,
+    "group_mean_1line_x100": 0.1429895714285714,
+    "group_mean_5line_x100": 0.10037864285714286,
+    "context_min_x100": 0.10037864285714286,
+    "context_max_x100": 0.14553871428571427
+  },
+  {
+    "plant": "carnation",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.1821242142857143,
+    "group_mean_1line_x100": 0.18177042857142858,
+    "group_mean_5line_x100": 0.2450782857142857,
+    "context_min_x100": 0.18177042857142858,
+    "context_max_x100": 0.2450782857142857
+  },
+  {
+    "plant": "ivy",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 3.009445606060605,
+    "group_mean_1line_x100": 0.42129068181818174,
+    "group_mean_5line_x100": 5.53633212121212,
+    "context_min_x100": 0.42129068181818174,
+    "context_max_x100": 5.53633212121212
+  },
+  {
+    "plant": "ivy",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 8.690104116161617,
+    "group_mean_1line_x100": 0.17003388888888887,
+    "group_mean_5line_x100": 9.288806060606063,
+    "context_min_x100": 0.17003388888888887,
+    "context_max_x100": 9.288806060606063
+  },
+  {
+    "plant": "ivy",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 1.3169409595959596,
+    "group_mean_1line_x100": 0.1634558080808081,
+    "group_mean_5line_x100": 0.9813739898989898,
+    "context_min_x100": 0.1634558080808081,
+    "context_max_x100": 1.3169409595959596
+  },
+  {
+    "plant": "ivy",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 1.1655164646464644,
+    "group_mean_1line_x100": 0.3597225252525253,
+    "group_mean_5line_x100": 5.389838535353535,
+    "context_min_x100": 0.3597225252525253,
+    "context_max_x100": 5.389838535353535
+  },
+  {
+    "plant": "ivy",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.24321914141414142,
+    "group_mean_1line_x100": 0.23762308080808084,
+    "group_mean_5line_x100": 1.0681228282828286,
+    "context_min_x100": 0.23762308080808084,
+    "context_max_x100": 1.0681228282828286
+  },
+  {
+    "plant": "ivy",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.11064361111111111,
+    "group_mean_1line_x100": 0.1555689393939394,
+    "group_mean_5line_x100": 0.09260833333333333,
+    "context_min_x100": 0.09260833333333333,
+    "context_max_x100": 0.1555689393939394
+  },
+  {
+    "plant": "ivy",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.25964757575757574,
+    "group_mean_1line_x100": 0.22162373737373736,
+    "group_mean_5line_x100": 0.20119419191919188,
+    "context_min_x100": 0.20119419191919188,
+    "context_max_x100": 0.25964757575757574
+  },
+  {
+    "plant": "primrose",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 0.7230012499999999,
+    "group_mean_1line_x100": 1.9150470833333333,
+    "group_mean_5line_x100": 1.8310495833333333,
+    "context_min_x100": 0.7230012499999999,
+    "context_max_x100": 1.9150470833333333
+  },
+  {
+    "plant": "primrose",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 5.001752916666667,
+    "group_mean_1line_x100": 0.14022916666666665,
+    "group_mean_5line_x100": 5.3654504166666666,
+    "context_min_x100": 0.14022916666666665,
+    "context_max_x100": 5.3654504166666666
+  },
+  {
+    "plant": "primrose",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.21518333333333334,
+    "group_mean_1line_x100": 0.11878416666666668,
+    "group_mean_5line_x100": 0.7527349999999999,
+    "context_min_x100": 0.11878416666666668,
+    "context_max_x100": 0.7527349999999999
+  },
+  {
+    "plant": "primrose",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 6.424387916666667,
+    "group_mean_1line_x100": 0.25125416666666667,
+    "group_mean_5line_x100": 9.35545875,
+    "context_min_x100": 0.25125416666666667,
+    "context_max_x100": 9.35545875
+  },
+  {
+    "plant": "primrose",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.22710208333333332,
+    "group_mean_1line_x100": 0.26827958333333335,
+    "group_mean_5line_x100": 0.7614845833333335,
+    "context_min_x100": 0.22710208333333332,
+    "context_max_x100": 0.7614845833333335
+  },
+  {
+    "plant": "primrose",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.13280708333333333,
+    "group_mean_1line_x100": 0.17527416666666668,
+    "group_mean_5line_x100": 0.14118291666666666,
+    "context_min_x100": 0.13280708333333333,
+    "context_max_x100": 0.17527416666666668
+  },
+  {
+    "plant": "primrose",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.2680325,
+    "group_mean_1line_x100": 0.24582708333333336,
+    "group_mean_5line_x100": 0.21907375,
+    "context_min_x100": 0.21907375,
+    "context_max_x100": 0.2680325
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "admiration",
+    "final_group_mean_3line_x100": 2.536432833333333,
+    "group_mean_1line_x100": 2.9689593333333337,
+    "group_mean_5line_x100": 1.622236833333333,
+    "context_min_x100": 1.622236833333333,
+    "context_max_x100": 2.9689593333333337
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "love",
+    "final_group_mean_3line_x100": 4.420259833333334,
+    "group_mean_1line_x100": 0.32549649999999997,
+    "group_mean_5line_x100": 3.0165595,
+    "context_min_x100": 0.32549649999999997,
+    "context_max_x100": 4.420259833333334
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "desire",
+    "final_group_mean_3line_x100": 0.9610326666666666,
+    "group_mean_1line_x100": 0.20836183333333333,
+    "group_mean_5line_x100": 0.8783713333333334,
+    "context_min_x100": 0.20836183333333333,
+    "context_max_x100": 0.9610326666666666
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "joy",
+    "final_group_mean_3line_x100": 2.3339776666666667,
+    "group_mean_1line_x100": 0.44518349999999995,
+    "group_mean_5line_x100": 1.4921333333333333,
+    "context_min_x100": 0.44518349999999995,
+    "context_max_x100": 2.3339776666666667
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "sadness",
+    "final_group_mean_3line_x100": 0.26632066666666665,
+    "group_mean_1line_x100": 0.2678255,
+    "group_mean_5line_x100": 0.282307,
+    "context_min_x100": 0.26632066666666665,
+    "context_max_x100": 0.282307
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "fear",
+    "final_group_mean_3line_x100": 0.1263995,
+    "group_mean_1line_x100": 0.15744416666666666,
+    "group_mean_5line_x100": 0.11390016666666665,
+    "context_min_x100": 0.11390016666666665,
+    "context_max_x100": 0.15744416666666666
+  },
+  {
+    "plant": "rosemary",
+    "emotion": "anger",
+    "final_group_mean_3line_x100": 0.18371783333333336,
+    "group_mean_1line_x100": 0.19848500000000002,
+    "group_mean_5line_x100": 0.17234766666666665,
+    "context_min_x100": 0.17234766666666665,
+    "context_max_x100": 0.19848500000000002
+  }
+]

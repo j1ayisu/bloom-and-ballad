@@ -1,0 +1,213 @@
+{
+  "title": "Data & Patterns",
+  "date": "2026-11-28",
+  "audience": "General public; English website",
+  "sections": [
+    {
+      "id": "start",
+      "title": "How we analysed the songs",
+      "body": "What patterns appear around the twenty selected plants? Follow the analysis from checked lyrics to counts, nearby words, song topics and emotional language. Each step shows what we did, what the evidence supports and how we checked it. Plants & Society then explains what these patterns can mean within historical songs.",
+      "finding": "",
+      "caption": "",
+      "fig": null,
+      "details_title": "",
+      "details": "",
+      "button": "",
+      "button_target": ""
+    },
+    {
+      "id": "data",
+      "title": "Start with the texts",
+      "body": "We began with 5,818 catalogue records from the English Broadside Ballad Archive (EBBA), which preserves printed song sheets. We selected 20 plants with at least ten records each for comparison. We checked original transcriptions, searched spelling variants of the plant names, and reviewed possible false matches.",
+      "finding": "The corrected set contains 926 records with at least one selected plant. Closely related texts form 587 working groups.",
+      "caption": "Of 5,818 supplied records, 5,810 have recovered lyrics. Missing text is not evidence that a plant is absent.",
+      "fig": "F01_data_path",
+      "visible_note": "Counts cover the supplied collection, including uncertain dates and places. These 20 plants are a selected panel, not a historical top-twenty ranking.",
+      "details_title": "How did we check plant names?",
+      "details": "Spelling variants were linked for searching, while quotations and model inputs kept the original wording. We checked whether a match referred to a plant, a comparison or a plant-derived material. Fourteen uses of vine that meant fine were removed. This was a targeted correction, not proof that every possible error has been found.",
+      "button": "See the data and checking rules",
+      "button_target": "Data & Methods / corpus and botanical checks"
+    },
+    {
+      "id": "counts",
+      "title": "Count where plants appear",
+      "body": "We first counted the records containing each plant. A plant counts once in a record, even when a refrain repeats it many times. We also kept separate counts of written mentions and groups of related texts.",
+      "finding": "Rose appears in 306 records and lily in 189. They are the most widespread names within this selected panel.",
+      "caption": "Each bar counts catalogue records containing a plant. One record can contain several plants, so the bars overlap in membership.",
+      "fig": "F02_plant_records",
+      "details_title": "What do the different counts mean?",
+      "details": "A record is one archive item. An occurrence is one written mention, including repeated words. A text group brings closely related records together and is an approximate grouping, not a confirmed count of independent songs. Comparing these counts helps reveal the influence of refrains and repeated versions.",
+      "button": "Explore all 20 plant profiles",
+      "button_target": "Plants / index"
+    },
+    {
+      "id": "words",
+      "title": "Look at the words nearby",
+      "body": "For each plant, we examined its line and up to one line on either side, within the same verse section. We removed routine grammar words and counted each nearby word once per text group. We kept useful comparison and negation words, including like and not.",
+      "finding": "Around rose, cheeks, red and beauty recur across several text groups. These words point toward bodily description and praise, which the original passages can explain.",
+      "caption": "Rose example. Larger words appear near rose in more text groups. Size is scaled within this plant; colour and position add no meaning.",
+      "fig": "F03_rose_wordcloud",
+      "table": {
+        "headers": [
+          "Nearby word",
+          "Text groups containing it"
+        ],
+        "rows": [
+          [
+            "like",
+            "46 / 192"
+          ],
+          [
+            "cheeks",
+            "38 / 192"
+          ],
+          [
+            "sweet",
+            "34 / 192"
+          ],
+          [
+            "lily",
+            "32 / 192"
+          ],
+          [
+            "red",
+            "22 / 192"
+          ]
+        ]
+      },
+      "details_title": "Why count text groups?",
+      "details": "A repeated refrain or several closely related copies could make one word look unusually common. Counting a word once per group shows how widely it appears across the related-text groups. We also checked one-line and five-line contexts to see whether a different amount of surrounding text changed the picture.",
+      "button": "Read the full rose profile",
+      "button_target": "Plants / rose"
+    },
+    {
+      "id": "topics",
+      "title": "Compare the songs' topics",
+      "body": "Next, we linked plant records to EBBA's topic labels, such as love, alcohol and war. We compared each plant's records with other labelled records, excluding closely related versions from the comparison group. These labels describe whole songs, not the emotion of one line.",
+      "finding": "Love is frequent in myrtle and willow records. Records with barley or tobacco carry the alcohol tag more often than other records do. Laurel shows a similar pattern for war.",
+      "caption": "Six examples from the twenty-plant analysis. Each plant has its own comparison group. Records without topic lists are excluded from these percentages.",
+      "fig": "F04_topic_comparison",
+      "details_title": "View the counts behind these percentages",
+      "details": "A record may carry several archive topics, so topic percentages do not add to 100. The comparison group can include other selected plants; it excludes every recognized text group containing the focal plant. These are descriptive comparisons, not claims that a plant causes a theme.",
+      "data_table": {
+        "headers": [
+          "Plant / topic",
+          "Plant records",
+          "Other records"
+        ],
+        "rows": [
+          [
+            "Myrtle / love",
+            "45 / 48",
+            "1852 / 5704"
+          ],
+          [
+            "Willow / love",
+            "54 / 71",
+            "1844 / 5682"
+          ],
+          [
+            "Rose / love",
+            "150 / 304",
+            "1745 / 5441"
+          ],
+          [
+            "Barley / alcohol",
+            "28 / 73",
+            "288 / 5678"
+          ],
+          [
+            "Tobacco / alcohol",
+            "21 / 59",
+            "296 / 5694"
+          ],
+          [
+            "Laurel / military / war",
+            "23 / 50",
+            "619 / 5702"
+          ]
+        ]
+      },
+      "button": "See the topic method and full comparisons",
+      "button_target": "Data & Methods / archive topics"
+    },
+    {
+      "id": "feelings",
+      "title": "Explore emotional language",
+      "body": "We used an existing AI emotion model to score the original language around each plant. We averaged passages within records, then gave each related-text group equal weight. We also compared one-, three- and five-line contexts.",
+      "finding": "Rose scores highest for admiration among its displayed labels; willow shows both love and sadness. These patterns guide closer reading, rather than give every plant one fixed emotion.",
+      "caption": "Darker cells show higher model scores. Values are scores multiplied by 100, not percentages of songs. Small ranges show changes with context length; they are not confidence intervals.",
+      "fig": "F05_emotion_overview",
+      "visible_note": "Read this as a computer-generated overview of nearby language. Low scores do not prove that an emotion is absent.",
+      "details_title": "What can the model tell us?",
+      "details": "Seven selected emotion categories are shown from a model with 28 outputs. The scores do not add to 100. They describe the model's response to nearby wording and do not measure historical readers' feelings. A small context-reading pilot helped identify errors and ambiguities; it did not replace the full collection's classifier scores.",
+      "button": "How were the emotion readings checked?",
+      "button_target": "Data & Patterns / #reading"
+    },
+    {
+      "id": "reading",
+      "title": "Check the readings against the lyrics",
+      "body": "Each plant received two illustrative passages, with fuller readings where needed. We asked who was speaking, what they felt, and what the plant was doing. We kept the plant's role separate from the surrounding emotion.",
+      "finding": "Myrtle can provide a setting for grief or pleasure. Its strong connection with love-themed songs does not require every passage to express the same feeling.",
+      "caption": "Two original myrtle passages, selected to compare different uses. They show contrasting possibilities, not their proportions across all myrtle records.",
+      "fig": null,
+      "quotes": [
+        {
+          "ebba_id": "30923",
+          "start": 11,
+          "end": 14,
+          "text": "Thus I sate musing all alone,\nin the shady myrtle Grove,\nAs to my self, I made a moan,\nAnd every Eccho gave a Groan;",
+          "feeling": "Grief and solitude",
+          "role": "A place where the speaker sits and mourns",
+          "evidence": "alone; moan; Groan"
+        },
+        {
+          "ebba_id": "21078",
+          "start": 31,
+          "end": 35,
+          "text": "But whilst the Christial Springs do stream,\nAnd Mirtle Shades most pleasant are,\nwhich the Nimphs they do raise;\nWhilst they embrace each other still,\nwith all the pleasures Cupid can yield,",
+          "feeling": "Pleasure and affection",
+          "role": "A shaded setting for the lovers",
+          "evidence": "pleasant; embrace; pleasures"
+        }
+      ],
+      "visible_note": "Source readings were AI-assisted. The project author reviewed twelve excerpts as qualitative checks, not as a model-accuracy benchmark.",
+      "details_title": "What did the reading checks add?",
+      "details": "The small reader review helped identify mixed feelings, unclear context and words that were not botanical. A passage about weeping for joy, for example, should not automatically be treated as sad. These checks improved particular interpretations; they do not establish an accuracy rate for the entire corpus.",
+      "button": "Continue to the result checks",
+      "button_target": "Data & Patterns / #checks"
+    },
+    {
+      "id": "checks",
+      "title": "Check how the results change",
+      "body": "We tested whether the picture changed when we counted related versions equally, changed the amount of nearby text, or removed one text group at a time. We also repeated comparisons within a provisional England-and-seventeenth-century subset.",
+      "finding": "Seven of fifteen carnation records carry a death tag, but all seven belong to one text group. The checked passage describes joy in heaven. A song's topic and a plant's local emotional setting can differ.",
+      "caption": "Carnation example: repeated versions affect the record count. Reading the words adds information that the whole-song death tag cannot provide.",
+      "fig": "F06_version_check",
+      "details_title": "Which checks were used?",
+      "details": "The project compared records with equally weighted text groups, changed context length, removed one focal group at a time, checked missing-topic limits, and repeated analyses within the provisional period/place subset. The model study also compared plant passages with other passages in the same song. These checks address different questions; no single check establishes historical representativeness or model accuracy. Carnation source: EBBA 20036, lines 61-88.",
+      "source_link": {
+        "label": "Read the carnation passage (EBBA 20036)",
+        "url": "https://ebba.english.ucsb.edu/ballad/20036/ebba-xml-20036"
+      },
+      "button": "Read the full checks and limitations",
+      "button_target": "Data & Methods / sensitivity and interpretation"
+    },
+    {
+      "id": "patterns-summary",
+      "title": "What the data establishes",
+      "body": "Rose and lily are the most widespread names within the selected panel. Nearby-word counts and archive topics reveal different recurring contexts, including bodily description, courtship, drinking and war. The source checks also show that a recurring topic can contain different local feelings, and that repeated versions can affect a pattern's apparent strength.",
+      "finding": "The evidence supports recurring, varied plant associations whose interpretation depends on context. These results give the historical readings a basis that extends beyond a few chosen quotations.",
+      "caption": "",
+      "fig": null,
+      "scholarship": "",
+      "details_title": "",
+      "details": "",
+      "button": "Continue to Plants & Society",
+      "button_target": "Plants & Society / index",
+      "secondary_button": "Explore the individual plants",
+      "secondary_target": "Plants / index",
+      "visible_note": "Next: how do speakers use these recurring associations to express expectations about beauty, relationships, responsibility and honour?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "excluded_windows": 14,
+  "excluded_records": [
+    "32977",
+    "33018",
+    "33019",
+    "33880"
+  ],
+  "excluded_vine_groups": [
+    "21985",
+    "30645",
+    "31190"
+  ],
+  "before": {
+    "records": 929,
+    "working_groups": 589,
+    "plant_line_windows": 1985
+  },
+  "after": {
+    "records": 926,
+    "working_groups": 587,
+    "plant_line_windows": 1971
+  },
+  "occurrences_before": 2054,
+  "occurrences_after": 2040,
+  "scope": "Non-destructive overlay; earlier PDFs and website are not silently overwritten. This is a targeted homograph repair, not a new exhaustive human audit of every plant mention."
+}
