@@ -1,0 +1,16 @@
+{
+  "report": "Plants_Feeling_and_Song_Revised_Study.pdf",
+  "date": "2026-11-24",
+  "sha256": "843c882327076feab094126d92b6531ea19ecfd4a63b077a6d8efe4cbf5f5a88",
+  "scope": "Website transcription and presentation checks only; not revalidation of the research.",
+  "checks_passed": 11279,
+  "checks_failed": 0,
+  "summary": [
+    "101 chapters and all report text/table cells retained.",
+    "20 profiles, 40 selected original passages and all 1040 topic comparisons match final source.",
+    "All current model result rows match revised CSVs.",
+    "1985 source contexts and eight actual reader responses retained.",
+    "53 SVG figures differ from report figures only in hex colors.",
+    "Original final PDF and analysis CSV downloads unchanged."
+  ]
+}

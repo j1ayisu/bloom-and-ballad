@@ -1,0 +1,66 @@
+[
+  {
+    "case_id": "H01",
+    "raw_response_zh": "H01：平静、慵懒，带一点温柔或感官的美感（\"sweet breezes\"、\"carelessly laid\"）；植物是场景，她躺在开满百合的河岸上。",
+    "emotion_english": "Calm and languid, with some tenderness or sensual beauty.",
+    "role_english": "Setting: she lies on a bank of lilies, read by the participant as a riverbank.",
+    "evidence_quoted_by_reader": ["sweet breezes", "carelessly laid"],
+    "uncertainty_english": "The affect is described gently, rather than as a single strong category."
+  },
+  {
+    "case_id": "H02",
+    "raw_response_zh": "H02：喜悦、爱慕（\"raisde my heart lightly\"、\"my deare\"），可能还有一层哀伤，但光靠片段判断不了；植物是叠句里反复出现的名字（\"Oh Willow, etc.\"），具体作用看不出来。",
+    "emotion_english": "Joy and affection; possibly an additional sadness, but the excerpt is insufficient to decide.",
+    "role_english": "A name repeated in the refrain; its specific function is unclear in the excerpt.",
+    "evidence_quoted_by_reader": ["raisde my heart lightly", "my deare", "Oh Willow, etc."],
+    "uncertainty_english": "Sadness is tentative; the specific symbolic role cannot be determined from the excerpt."
+  },
+  {
+    "case_id": "H03",
+    "raw_response_zh": "H03：赞美、倾慕（\"beauty without peer\"）；植物用来描写外貌，把脸颊比作深红的玫瑰。",
+    "emotion_english": "Praise and admiration.",
+    "role_english": "Bodily comparison: cheeks are likened to a crimson rose.",
+    "evidence_quoted_by_reader": ["beauty without peer"],
+    "uncertainty_english": "No explicit uncertainty was stated."
+  },
+  {
+    "case_id": "H04",
+    "raw_response_zh": "H04：赞美，语气可能有点俏皮或乡土（\"rude\"、重复的 \"yellow, yellow\"）；植物用来描写外貌，红润像玫瑰，肤色像百合。",
+    "emotion_english": "Praise; the tone may be playful or rustic.",
+    "role_english": "Bodily comparison: redness like a rose and complexion like a lily.",
+    "evidence_quoted_by_reader": ["rude", "yellow, yellow"],
+    "uncertainty_english": "The playful or rustic tone is tentative."
+  },
+  {
+    "case_id": "H05",
+    "raw_response_zh": "H05：悲伤、哀悼（\"bemoan the loss\"、\"disconsolate\"、\"dropping wings\"）；植物是场景，鸽子落在桃金娘树上。它可能有象征意义，但片段里看不出来。",
+    "emotion_english": "Sadness and mourning.",
+    "role_english": "Setting: the dove sits on a myrtle tree. A symbolic meaning is possible but not established by the excerpt.",
+    "evidence_quoted_by_reader": ["bemoan the loss", "disconsolate", "dropping wings"],
+    "uncertainty_english": "Any symbolism beyond the setting remains uncertain."
+  },
+  {
+    "case_id": "H06",
+    "raw_response_zh": "H06：偏明快（\"so gay\"），但信息很少，不好判断；植物像是代表人物，\"marygold\" 归他，\"I\" 和玫瑰并列，可能是以花自比。",
+    "emotion_english": "Somewhat cheerful, but there is too little information for a confident judgement.",
+    "role_english": "Possibly stands for a person or a floral self-comparison; this is tentative.",
+    "evidence_quoted_by_reader": ["so gay", "marygold", "I"],
+    "uncertainty_english": "Both the affect and the apparent personification/self-comparison are uncertain."
+  },
+  {
+    "case_id": "H07",
+    "raw_response_zh": "H07：看不出明显情感，\"needs must\" 带一点不得不如此的无奈；植物多半是象征，高枝遮住桃金娘，像在说地位高低或谁压过谁，具体指什么判断不了。",
+    "emotion_english": "No clear emotion; perhaps a little resignation or helplessness in 'needs must'.",
+    "role_english": "Probably symbolic: higher branches shading myrtle may suggest hierarchy or dominance, but the referent is unclear.",
+    "evidence_quoted_by_reader": ["needs must"],
+    "uncertainty_english": "The emotional nuance, symbolic reading and specific referent remain uncertain."
+  },
+  {
+    "case_id": "H08",
+    "raw_response_zh": "H08：期待、盼望，隐含着现在的不如意（\"cast off\"）；植物是象征，也像一件可以\"脱下\"的东西，结婚后就丢掉这身\"willow green\"，说明柳枝代表眼下这种不好的状态。",
+    "emotion_english": "Expectation and hope, implying present dissatisfaction.",
+    "role_english": "A symbolic, wearable sign of the present unwanted state, to be cast off after marriage.",
+    "evidence_quoted_by_reader": ["cast off", "willow green"],
+    "uncertainty_english": "Present dissatisfaction and the symbolic reading are inferences from the stated future action."
+  }
+]
